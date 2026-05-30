@@ -1,0 +1,42 @@
+name: data
+
+on:
+  schedule:
+    - cron: "0 22 * * *"   # daily at 22:00 UTC
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/flat.yml"
+      - "postprocessing.py"
+      - "requirements.txt"
+
+jobs:
+  scheduled:
+    runs-on: ubuntu-latest
+
+    env:
+      AZURE_BLOB: ${{ secrets.AZURE_BLOB }}
+
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Python packages
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Execute Python script
+        run: python postprocessing.py
+
+      - name: Add and commit
+        uses: EndBug/add-and-commit@v8
+        with:
+          committer_name: Automated
+          committer_email: actions@users.noreply.github.com
+          message: "Latest data"
