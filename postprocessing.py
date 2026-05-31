@@ -12,7 +12,7 @@ import os
 # -----------------------------------
 
 from dotenv import load_dotenv
-load_dotenv()
+load_dotenv(".env", override=True)
 
 print("AZURE_BLOB:", os.getenv("AZURE_BLOB"))
 
@@ -99,23 +99,14 @@ df.head()
 # DATE CLEANING
 # -----------------------------------
 
-df['date'] = df['date'].astype(str)
-
-df['inc_data_read'] = pd.to_datetime(df['date'], errors='coerce')
-
-df['date'] = pd.to_datetime(df['date'])
-
-print(df['date'].head())
-
-print(df['date'].dtype)
-
-print(df['date'].unique())
-
-df['year'].unique()
+df['date'] = pd.to_datetime(df['date'], errors='coerce')
 
 df['MONTH'] = df['date'].dt.month
 df['DAY'] = df['date'].dt.day
 df['YEAR'] = df['date'].dt.year
+
+df['date'] = df['date'].dt.date
+df['inc_data_read'] = df['date']
 
 df.columns
 
