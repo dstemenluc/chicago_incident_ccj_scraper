@@ -1,36 +1,66 @@
 name: data
 
 on:
-  schedule:
-    - cron: "0 22 * * *"
-  workflow_dispatch:
-  push:
-    paths:
-      - ".github/workflows/flat.yml"
-      - "postprocessing.py"
-      - "requirements.txt"
-      - "data/cpd_offense_lookup.csv"
+schedule:
+- cron: "0 22 * * *"   # Daily at 22:00 UTC
+workflow_dispatch:
+push:
+paths:
+- ".github/workflows/flat.yml"
+- "postprocessing.py"
+- "requirements.txt"
+- "data/**"
+
+permissions:
+contents: write
 
 jobs:
-  scheduled:
-    runs-on: ubuntu-latest
+scheduled:
+runs-on: ubuntu-latest
 
-    env:
-      AZURE_BLOB: ${{ secrets.AZURE_BLOB }}
+```
+env:
+  AZURE_BLOB: ${{ secrets.AZURE_BLOB }}
 
-    steps:
-      - name: Check out repo
-        uses: actions/checkout@v4
+steps:
+  - name: Check out repository
+    uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
+  - name: Set up Python
+    uses: actions/setup-python@v5
+    with:
+      python-version: "3.11"
 
-      - name: Install Python packages
-        run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
+  - name: Install Python packages
+    run: |
+      python -m pip install --upgrade pip
+      pip install -r requirements.txt
 
-      - name: Execute Python script
-        run: python postprocessing.py
+  - name: Show environment info
+    run: |
+      python --version
+      pwd
+      ls -la
+      ls -la data || true
+
+  - name: Run ETL script
+    run: python postprocessing.py
+
+  - name: Verify output file exists
+    run: |
+      ls -lh data/
+      test -f data/incident.csv
+
+  - name: Commit updated crime data
+    uses: EndBug/add-and-commit@v9
+    with:
+      add: "data/incident.csv"
+      default_author: github_actions
+      message: "Update daily crime tracker data"
+
+  - name: Workflow summary
+    run: |
+      echo "Crime data updated successfully"
+      echo "Azure upload completed"
+      echo "GitHub dataset updated"
+```

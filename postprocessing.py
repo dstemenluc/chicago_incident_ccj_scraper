@@ -284,15 +284,14 @@ print("sp=" in API_KEY)
 # SAVE LOCALLY
 # -----------------------------------
 
-output_csv = "incident.csv"
-#df.to_csv(output_csv, index=False, encoding='utf-8')
+OUTPUT_CSV = "data/incident.csv"
 
-output_csv = "incident.csv"
-#df.to_csv(output_csv, index=False, encoding='utf-8')
+df.to_csv(OUTPUT_CSV, index=False, encoding="utf-8")
+print(f"Saved local file: {OUTPUT_CSV}")
 
 azure_upload_df(
-    container_url=API_KEY,
+    container_url=AZURE_BLOB,
     df=df,
-    filename=output_csv,
+    filename="incident.csv",
     filepath=""
 )
