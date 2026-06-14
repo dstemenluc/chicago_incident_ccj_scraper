@@ -20,6 +20,7 @@ jobs:
 
     env:
       AZURE_BLOB: ${{ secrets.AZURE_BLOB }}
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
 
     steps:
       - name: Check out repository
