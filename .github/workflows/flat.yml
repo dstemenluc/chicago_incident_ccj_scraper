@@ -18,7 +18,6 @@ jobs:
 scheduled:
 runs-on: ubuntu-latest
 
-```
 env:
   AZURE_BLOB: ${{ secrets.AZURE_BLOB }}
 
