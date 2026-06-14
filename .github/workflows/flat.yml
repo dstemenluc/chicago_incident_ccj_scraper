@@ -1,10 +1,10 @@
 name: data
 
 on:
-schedule:
-- cron: "0 22 * * *"   # Daily at 22:00 UTC
-workflow_dispatch:
-push:
+  schedule:
+  - cron: "0 22 * * *"   # Daily at 22:00 UTC
+  workflow_dispatch:
+  push:
 paths:
 - ".github/workflows/flat.yml"
 - "postprocessing.py"
@@ -12,10 +12,10 @@ paths:
 - "data/**"
 
 permissions:
-contents: write
+  contents: write
 
 jobs:
-scheduled:
+  scheduled:
 runs-on: ubuntu-latest
 
 env:
