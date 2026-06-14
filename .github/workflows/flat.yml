@@ -62,4 +62,3 @@ steps:
       echo "Crime data updated successfully"
       echo "Azure upload completed"
       echo "GitHub dataset updated"
-```
