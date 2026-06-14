@@ -290,7 +290,7 @@ df.to_csv(OUTPUT_CSV, index=False, encoding="utf-8")
 print(f"Saved local file: {OUTPUT_CSV}")
 
 azure_upload_df(
-    container_url=AZURE_BLOB,
+    container_url=API_KEY,
     df=df,
     filename="incident.csv",
     filepath=""
