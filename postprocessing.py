@@ -11,12 +11,28 @@ import os
 # LOCAL SAVE FUNCTION
 # -----------------------------------
 
-from dotenv import load_dotenv
 load_dotenv(".env", override=True)
+ 
+API_KEY = os.getenv("AZURE_BLOB")
 
-print("AZURE_BLOB:", os.getenv("AZURE_BLOB"))
+print(API_KEY is not None)
 
+import os
+
+print(os.getcwd())
+print(os.path.exists(".env"))
+
+# -----------------------------------
+# LOCAL SAVE FUNCTION
+# -----------------------------------
+
+#API_KEY = os.getenv("AZURE_BLOB")
 API_KEY = os.environ['AZURE_BLOB']
+print(API_KEY is not None)
+
+# -----------------------------------
+# LOCAL SAVE FUNCTION
+# -----------------------------------
 
 from azure.storage.blob import ContainerClient
 
@@ -90,7 +106,6 @@ def inc_data_read(start_year = 2018, full_dataset = True, convert_cook_crs = Tru
 
         return inc_gdf
 
-
 df = inc_data_read(start_year = 2018, full_dataset = True, convert_cook_crs = True)
 
 df.head()
@@ -115,15 +130,9 @@ df.columns
 # -----------------------------------
 
 lookup_path = "data/cpd_offense_lookup.csv"
+lookup = pd.read_csv(lookup_path, )
 
-lookup = pd.read_csv(lookup_path)
-
-df = df.merge(
-    lookup,
-    left_on=['iucr'],
-    right_on=['IUCR'],
-    how='left'
-)
+df = df.merge(lookup, left_on=['iucr'], right_on=['IUCR'], how='left')
 
 print(lookup.dtypes)
 
@@ -243,28 +252,9 @@ df['Case'] = 'All Incidents'
 # -----------------------------------
 
 drop_cols = [
-    'id',
-    'case_number',
-    'date',
-    'block',
-    'primary_type',
-    'description',
-    'location_description',
-    'fbi_code',
-    'x_coordinate',
-    'y_coordinate',
-    'updated_on',
-    'latitude',
-    'longitude',
-    'location',
-    'MONTH',
-    'DAY',
-    'arrest',
-    'iucr',
-    'domestic',
-    'year'
+    'id', 'case_number', 'date', 'block', 'primary_type', 'description', 'location_description', 'fbi_code',
+    'x_coordinate', 'y_coordinate', 'updated_on', 'latitude', 'longitude', 'location', 'MONTH', 'DAY', 'arrest', 'iucr', 'domestic', 'year'
 ]
-
 df.drop(columns=drop_cols, inplace=True)
 
 # -----------------------------------
@@ -282,8 +272,20 @@ df = df.rename(col_rename, axis=1)
 print(df.columns)
 
 # -----------------------------------
+# Check API keys
+# -----------------------------------
+
+print(API_KEY is not None)
+print(API_KEY.startswith("https://"))
+print("sig=" in API_KEY)
+print("sp=" in API_KEY)
+
+# -----------------------------------
 # SAVE LOCALLY
 # -----------------------------------
+
+output_csv = "incident.csv"
+#df.to_csv(output_csv, index=False, encoding='utf-8')
 
 output_csv = "incident.csv"
 #df.to_csv(output_csv, index=False, encoding='utf-8')

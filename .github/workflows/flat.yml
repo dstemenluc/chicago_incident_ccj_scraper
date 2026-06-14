@@ -2,13 +2,14 @@ name: data
 
 on:
   schedule:
-    - cron: "0 22 * * *"   # daily at 22:00 UTC
+    - cron: "0 22 * * *"
   workflow_dispatch:
   push:
     paths:
       - ".github/workflows/flat.yml"
       - "postprocessing.py"
       - "requirements.txt"
+      - "data/cpd_offense_lookup.csv"
 
 jobs:
   scheduled:
@@ -33,10 +34,3 @@ jobs:
 
       - name: Execute Python script
         run: python postprocessing.py
-
-      - name: Add and commit
-        uses: EndBug/add-and-commit@v8
-        with:
-          committer_name: Automated
-          committer_email: actions@users.noreply.github.com
-          message: "Latest data"
