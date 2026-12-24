@@ -10,6 +10,8 @@ on:
       - ".github/workflows/flat.yml"
       - "postprocessing.py"
       - "requirements.txt"
+      - "comparison.py"
+      - "data/cpd_offense_lookup.csv"
 
 permissions:
   contents: write
@@ -50,23 +52,34 @@ jobs:
       - name: Run ETL script and upload to Azure
         run: python postprocessing.py
 
+      - name: Generate YTD crime comparisons
+        run: python comparison.py
+
       - name: Verify aggregated CSV files
         run: |
           test -s data/incident_monthly.csv
           test -s data/incident_monthly_features.csv
           test -s data/incident_monthly_citywide.csv
+          test -s data/incident_ytd_comparison.csv
           ls -lh data/incident_monthly*.csv
           head -n 5 data/incident_monthly.csv
           head -n 5 data/incident_monthly_features.csv
           head -n 5 data/incident_monthly_citywide.csv
+          head -n 5 data/incident_ytd_comparison.csv
           wc -l data/incident_monthly*.csv
 
       - name: Commit aggregated crime data
         uses: EndBug/add-and-commit@v9
         with:
-          add: '["data/incident_monthly.csv", "data/incident_monthly_features.csv", "data/incident_monthly_citywide.csv"]'
+          add: '["data/incident_monthly.csv", "data/incident_monthly_features.csv", "data/incident_monthly_citywide.csv", "data/incident_ytd_comparison.csv"]'
           message: 'Update monthly Chicago crime data'
           default_author: github_actions
+
+      - name: Update Datawrapper chart descriptions
+        env:
+          DATAWRAPPER_API: ${{ secrets.DATAWRAPPER_API }}
+          DATAWRAPPER_DRY_RUN: "false"
+        run: python comparison.py
 
       - name: Workflow summary
         if: success()

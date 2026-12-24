@@ -4,3 +4,4 @@ datawrapper
 geopandas
 azure-storage-blob
 python-dotenv
+requests
