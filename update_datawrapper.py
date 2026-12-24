@@ -14,7 +14,7 @@ CHART_MAP = {
     'Murder - 1st Degree': 'Kv3V5',
     'Armed Robbery': 'kU1dw',
     'Burglary': '9AUFG',
-    'Gun-related Incidents': 'MK8rA'
+    'Gun-Related Incidents': 'MK8rA'
     #'Motor Vehicle Theft': 'XXXXX',
     #'Robbery': 'XXXXX',
     #'Theft': 'XXXXX'
