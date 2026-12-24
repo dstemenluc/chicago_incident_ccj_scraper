@@ -1,29 +1,11 @@
 import pandas as pd
-import os
 import calendar
-import requests
 
 # ============================================================
 # SETTINGS
 # ============================================================
 
 DATA_FILE = 'data/incident_monthly_citywide.csv'
-
-# Set to True initially to test without updating Datawrapper
-DRY_RUN = False
-
-# Map offense descriptions to existing Datawrapper chart IDs
-CHART_MAP = {
-    'Reported Incidents': 'ExdV1'
-    #'Aggravated Assault': 'XXXXX',
-    #'Aggravated Battery': 'XXXXX',
-    #'Burglary': 'XXXXX',
-    #'Domestic Battery': 'XXXXX',
-    #'Motor Vehicle Theft': 'XXXXX',
-    #'Robbery': 'XXXXX',
-    #'Theft': 'XXXXX'
-}
-
 
 # ============================================================
 # IMPORT MONTHLY DATA
@@ -221,74 +203,3 @@ print(
         ]
     ].to_string(index=False)
 )
-
-# ============================================================
-# UPDATE EXISTING DATAWRAPPER CHARTS
-# ============================================================
-
-if not DRY_RUN:
-
-    API_KEY = os.environ['DATAWRAPPER_API']
-
-    headers = {
-        'Authorization': f'Bearer {API_KEY}',
-        'Content-Type': 'application/json'
-    }
-
-for offense, chart_id in CHART_MAP.items():
-
-    matching_row = comparison_df.loc[
-        comparison_df['OffenseDescription'] == offense
-    ]
-
-    if matching_row.empty:
-        raise ValueError(
-            f"Offense not found in CSV: {offense}"
-        )
-
-    description = matching_row.iloc[0]['Description']
-
-    print("--------------------------------------")
-    print("Offense:", offense)
-    print("Chart ID:", chart_id)
-    print("Description:", description)
-
-    # Preview only during testing
-    if DRY_RUN:
-        continue
-
-    if chart_id == 'XXXXX':
-        raise ValueError(
-            f"Missing Datawrapper chart ID for {offense}"
-        )
-
-    # Update only the chart description
-    response = requests.patch(
-        f'https://api.datawrapper.de/v3/charts/{chart_id}',
-        headers=headers,
-        json={
-            'metadata': {
-                'describe': {
-                    'intro': description
-                }
-            }
-        },
-        timeout=60
-    )
-
-    response.raise_for_status()
-
-    print("Chart description updated.")
-
-    # Republish the existing chart
-    response = requests.post(
-        f'https://api.datawrapper.de/v3/charts/{chart_id}/publish',
-        headers=headers,
-        timeout=120
-    )
-
-    response.raise_for_status()
-
-    print("Chart publishing requested.")
-
-print("All comparison processing completed.")

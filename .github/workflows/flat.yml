@@ -1,4 +1,3 @@
-
 name: data
 
 on:
@@ -11,6 +10,7 @@ on:
       - "postprocessing.py"
       - "requirements.txt"
       - "comparison.py"
+      - "update_datawrapper.py"
       - "data/cpd_offense_lookup.csv"
 
 permissions:
@@ -61,12 +61,24 @@ jobs:
           test -s data/incident_monthly_features.csv
           test -s data/incident_monthly_citywide.csv
           test -s data/incident_ytd_comparison.csv
-          ls -lh data/incident_monthly*.csv
+
+          echo "FILE SIZES"
+          ls -lh data/incident_monthly*.csv data/incident_ytd_comparison.csv
+
+          echo "DETAILED MONTHLY DATA"
           head -n 5 data/incident_monthly.csv
+
+          echo "COMMUNITY AREA MONTHLY DATA"
           head -n 5 data/incident_monthly_features.csv
+
+          echo "CITYWIDE MONTHLY DATA"
           head -n 5 data/incident_monthly_citywide.csv
+
+          echo "YTD COMPARISON DATA"
           head -n 5 data/incident_ytd_comparison.csv
-          wc -l data/incident_monthly*.csv
+
+          echo "ROW COUNTS"
+          wc -l data/incident_monthly*.csv data/incident_ytd_comparison.csv
 
       - name: Commit aggregated crime data
         uses: EndBug/add-and-commit@v9
@@ -78,13 +90,14 @@ jobs:
       - name: Update Datawrapper chart descriptions
         env:
           DATAWRAPPER_API: ${{ secrets.DATAWRAPPER_API }}
-          DATAWRAPPER_DRY_RUN: "false"
-        run: python comparison.py
+        run: python update_datawrapper.py
 
       - name: Workflow summary
         if: success()
         run: |
           echo "Crime data processing completed successfully"
           echo "Azure upload completed"
-          echo "Aggregated monthly CSV verified"
+          echo "YTD comparisons generated"
+          echo "All four aggregated CSV files verified"
           echo "GitHub update step completed"
+          echo "Datawrapper update step completed"
