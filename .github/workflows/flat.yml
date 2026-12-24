@@ -58,7 +58,7 @@ jobs:
           ls -lh data/incident_monthly*.csv
           head -n 5 data/incident_monthly.csv
           head -n 5 data/incident_monthly_features.csv
-          head -n data/incident_monthly_citywide.csv
+          head -n 5 data/incident_monthly_citywide.csv
           wc -l data/incident_monthly*.csv
 
       - name: Commit aggregated crime data
