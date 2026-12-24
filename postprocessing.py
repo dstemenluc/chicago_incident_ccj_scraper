@@ -151,6 +151,26 @@ df = df.merge(
 print(lookup.dtypes)
 
 # -----------------------------------
+# Gun Flag
+# -----------------------------------
+
+# ============================================================
+# IDENTIFY GUN-RELATED INCIDENTS
+# ============================================================
+
+df['GunRelated'] = (
+    df['Description']
+    .str.contains(
+        r'\b(?:firearms?|handguns?|guns?)\b',
+        case=False,
+        na=False,
+        regex=True
+    )
+    .astype(int)
+)
+
+
+# -----------------------------------
 # DV FLAGS
 # -----------------------------------
 
@@ -316,12 +336,8 @@ azure_upload_df(
 
 # Select variables needed for aggregation
 agg_df = df[
-    [
-        'inc_data_read',
-        'CommunityArea',
-        'OffenseDescription',
-        'CaseSort'
-    ]
+    ['inc_data_read', 'CommunityArea',
+     'OffenseDescription', 'CaseSort', 'GunRelated']
 ].copy()
 
 # Convert incident date to datetime
@@ -443,6 +459,32 @@ print("Detailed monthly offense CSV created.")
 
 
 # ============================================================
+# AGGREGATE GUN-RELATED INCIDENTS
+# ============================================================
+
+gun_monthly_df = (
+    agg_df
+    .groupby(group_cols, as_index=False)['GunRelated']
+    .sum()
+    .rename(columns={
+        'GunRelated': 'Gun-Related Incidents'
+    })
+)
+
+monthly_features_df = monthly_features_df.merge(
+    gun_monthly_df,
+    on=group_cols,
+    how='left',
+    validate='one_to_one'
+)
+
+monthly_features_df['Gun-Related Incidents'] = (
+    monthly_features_df['Gun-Related Incidents']
+    .fillna(0)
+    .astype(int)
+)
+
+# ============================================================
 # DATASET 2: MONTHLY OFFENSE COLUMNS BY COMMUNITY AREA
 # ============================================================
 
@@ -508,7 +550,10 @@ citywide_group_cols = [
 ]
 
 # Define count variables
-count_cols = ['Reported Incidents'] + offense_categories
+count_cols = [
+    'Reported Incidents',
+    'Gun-Related Incidents'
+] + offense_categories
 
 # Aggregate across all community areas
 citywide_monthly_df = (
