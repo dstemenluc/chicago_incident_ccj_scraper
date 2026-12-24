@@ -1,118 +1,193 @@
 ﻿IUCR,PrimaryType,Description,IndexOffenseSort,IndexOffense,OffenseDescription,OffenseDescriptionSort,OffenseType,OffenseTypeSort
+0263,CRIMINAL SEXUAL ASSAULT,AGGRAVATED - KNIFE / CUTTING INSTRUMENT,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
+0312,ROBBERY,ARMED - KNIFE / CUTTING INSTRUMENT,1,Violent Index Offense,Armed Robbery,17,Person offense,1
+0313,ROBBERY,ARMED - OTHER DANGEROUS WEAPON,1,Violent Index Offense,Armed Robbery,17,Person offense,1
+0320,ROBBERY,STRONG ARM - NO WEAPON,1,Violent Index Offense,Robbery,18,Person offense,1
+0331,ROBBERY,ATTEMPT AGGRAVATED,1,Violent Index Offense,Robbery,18,Person offense,1
+0334,ROBBERY,ATTEMPT ARMED - KNIFE / CUTTING INSTRUMENT,1,Violent Index Offense,Armed Robbery,17,Person offense,1
+0337,ROBBERY,ATTEMPT ARMED - OTHER DANGEROUS WEAPON,1,Violent Index Offense,Armed Robbery,17,Person offense,1
+033A,ROBBERY,ATTEMPT ARMED - HANDGUN,1,Violent Index Offense,Armed Robbery,17,Person offense,1
+033B,ROBBERY,ATTEMPT ARMED - OTHER FIREARM,1,Violent Index Offense,Armed Robbery,17,Person offense,1
+0340,ROBBERY,ATTEMPT STRONG ARM - NO WEAPON,1,Violent Index Offense,Robbery,18,Person offense,1
+041A,BATTERY,AGGRAVATED - HANDGUN,1,Violent Index Offense,Aggravated Battery with a Firearm,6,Person offense,1
+041B,BATTERY,AGGRAVATED - OTHER FIREARM,1,Violent Index Offense,Aggravated Battery with a Firearm,6,Person offense,1
+0420,BATTERY,AGGRAVATED - KNIFE / CUTTING INSTRUMENT,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
+0430,BATTERY,AGGRAVATED - OTHER DANGEROUS WEAPON,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
+0440,BATTERY,"""AGGRAVATED - HANDS, FISTS, FEET, NO / MINOR INJURY""",0,Non-Index Offense,Aggravated Battery,7,Person offense,1
+0450,BATTERY,AGGRAVATED PO: HANDGUN,1,Violent Index Offense,Aggravated Battery with a Firearm,6,Person offense,1
+0452,BATTERY,AGGRAVATED PO: KNIFE/CUT INSTR,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
+0453,BATTERY,AGGRAVATED PO: OTHER DANG WEAP,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
+0454,BATTERY,"""AGGRAVATED P.O. - HANDS, FISTS, FEET, NO / MINOR INJURY""",0,Non-Index Offense,Aggravated Battery,7,Person offense,1
+0461,BATTERY,"""AGGRAVATED P.O. - HANDS, FISTS, FEET, SERIOUS INJURY""",1,Violent Index Offense,Aggravated Battery,7,Person offense,1
+0462,BATTERY,"""AGG. PROTECTED EMPLOYEE - HANDS, FISTS, FEET, SERIOUS INJURY""",1,Violent Index Offense,Aggravated Battery,7,Person offense,1
+0475,BATTERY,OF AN UNBORN CHILD,0,Non-Index Offense,Battery,8,Person offense,1
+0479,BATTERY,"""AGGRAVATED - HANDS, FISTS, FEET, SERIOUS INJURY""",1,Violent Index Offense,Aggravated Battery,7,Person offense,1
+0482,BATTERY,AGG PRO.EMP:KNIFE/CUTTING INST,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
+0483,BATTERY,AGG PRO.EMP: OTHER DANG WEAPON,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
+0484,BATTERY,"""PROTECTED EMPLOYEE - HANDS, FISTS, FEET, NO / MINOR INJURY""",0,Non-Index Offense,Battery,8,Person offense,1
+0487,BATTERY,AGGRAVATED OF A UNBORN CHILD,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
+0488,BATTERY,AGGRAVATED DOMESTIC BATTERY - HANDGUN,1,Violent Index Offense,Aggravated Domestic Battery,9,Person offense,1
+0496,BATTERY,AGGRAVATED DOMESTIC BATTERY - KNIFE / CUTTING INSTRUMENT,1,Violent Index Offense,Aggravated Domestic Battery,9,Person offense,1
+0497,BATTERY,AGGRAVATED DOMESTIC BATTERY - OTHER DANGEROUS WEAPON,1,Violent Index Offense,Aggravated Domestic Battery,9,Person offense,1
+0498,BATTERY,"""AGG. DOMESTIC BATTERY - HANDS, FISTS, FEET, SERIOUS INJURY""",1,Violent Index Offense,Aggravated Domestic Battery,9,Person offense,1
+0501,OTHER OFFENSE,ANIMAL ABUSE / NEGLECT,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
+0502,OTHER OFFENSE,FALSE / STOLEN / ALTERED TRP,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
+0510,RITUALISM,"""AGG. RITUAL MUTILATION - HANDS, FISTS, FEET, SERIOUS INJURY""",1,Violent Index Offense,Aggravated Battery,7,Person offense,1
+051A,ASSAULT,AGGRAVATED - HANDGUN,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
+051B,ASSAULT,AGGRAVATED - OTHER FIREARM,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
+0520,ASSAULT,AGGRAVATED - KNIFE / CUTTING INSTRUMENT,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
+0530,ASSAULT,AGGRAVATED - OTHER DANGEROUS WEAPON,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
+0545,ASSAULT,"""PROTECTED EMPLOYEE - HANDS, FISTS, FEET, NO / MINOR INJURY""",0,Non-Index Offense,Assault,12,Person offense,1
+0550,ASSAULT,AGGRAVATED PO: HANDGUN,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
+0551,ASSAULT,AGGRAVATED PO: OTHER FIREARM,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
+0552,ASSAULT,AGGRAVATED PO:KNIFE/CUT INSTR,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
+0553,ASSAULT,AGGRAVATED PO: OTHER DANG WEAP,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
+0554,ASSAULT,"""AGGRAVATED POLICE OFFICER - HANDS, FISTS, FEET, NO INJURY""",0,Non-Index Offense,Aggravated Assault,11,Person offense,1
+0555,ASSAULT,AGG PRO.EMP: HANDGUN,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
+0556,ASSAULT,AGG PRO.EMP: OTHER FIREARM,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
+0557,ASSAULT,AGG PRO.EMP:KNIFE/CUTTING INST,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
+0558,ASSAULT,AGG PRO.EMP: OTHER DANG WEAPON,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
+0895,THEFT,FROM COIN-OP MACHINE/DEVICE,2,Property Index Offense,Theft,42,Property offense,3
+0915,MOTOR VEHICLE THEFT,"""TRUCK, BUS, MOTOR HOME""",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
+0917,MOTOR VEHICLE THEFT,"""CYCLE, SCOOTER, BIKE WITH VIN""",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
+0918,MOTOR VEHICLE THEFT,"""CYCLE, SCOOTER, BIKE NO VIN""",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
+0920,MOTOR VEHICLE THEFT,ATT: AUTOMOBILE,2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
+0925,MOTOR VEHICLE THEFT,"""ATTEMPT - TRUCK, BUS, MOTOR HOME""",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
+0927,MOTOR VEHICLE THEFT,"""ATTEMPT - CYCLE, SCOOTER, BIKE WITH VIN""",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
+0928,MOTOR VEHICLE THEFT,"""ATTEMPT - CYCLE, SCOOTER, BIKE NO VIN""",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
+0930,MOTOR VEHICLE THEFT,THEFT / RECOVERY - AUTOMOBILE,2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
+0935,MOTOR VEHICLE THEFT,"""THEFT / RECOVERY - TRUCK, BUS, MOBILE HOME""",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
+0937,MOTOR VEHICLE THEFT,"""THEFT / RECOVERY - CYCLE, SCOOTER, BIKE WITH VIN""",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
+0938,MOTOR VEHICLE THEFT,"""THEFT / RECOVERY - CYCLE, SCOOTER, BIKE NO VIN""",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
+1030,ARSON,POS: EXPLOSIVE/INCENDIARY DEV,0,Non-Index Offense,Arson,39,Property offense,3
+1195,DECEPTIVE PRACTICE,FINAN EXPLOIT-ELDERLY/DISABLED,0,Non-Index Offense,Fraud,46,Property offense,3
+1200,DECEPTIVE PRACTICE,STOLEN PROP: BUY/RECEIVE/POS.,0,Non-Index Offense,Fraud,46,Property offense,3
+1205,DECEPTIVE PRACTICE,"""THEFT BY LESSEE, NON-MOTOR VEHICLE""",0,Non-Index Offense,Fraud,46,Property offense,3
+1206,DECEPTIVE PRACTICE,"""THEFT BY LESSEE, MOTOR VEHICLE""",0,Non-Index Offense,Fraud,46,Property offense,3
+1210,DECEPTIVE PRACTICE,THEFT OF LABOR / SERVICES,0,Non-Index Offense,Fraud,46,Property offense,3
+1220,DECEPTIVE PRACTICE,THEFT OF LOST / MISLAID PROPERTY,0,Non-Index Offense,Fraud,46,Property offense,3
+1340,CRIMINAL DAMAGE,TO STATE SUP PROP,0,Non-Index Offense,Criminal Damage to Government Property,49,Property offense,3
+141A,WEAPONS VIOLATION,UNLAWFUL USE - HANDGUN,0,Non-Index Offense,Unlawful Use of a Weapon,34,Weapon offense,2
+141B,WEAPONS VIOLATION,UNLAWFUL USE - OTHER FIREARM,0,Non-Index Offense,Unlawful Use of a Weapon,34,Weapon offense,2
+141C,WEAPONS VIOLATION,UNLAWFUL USE - OTHER DANGEROUS WEAPON,0,Non-Index Offense,Unlawful Use of a Weapon,34,Weapon offense,2
+142A,WEAPONS VIOLATION,UNLAWFUL SALE - HANDGUN,0,Non-Index Offense,Unlawful Sale of a Firearm,35,Weapon offense,2
+142B,WEAPONS VIOLATION,UNLAWFUL SALE - OTHER FIREARM,0,Non-Index Offense,Unlawful Sale of a Firearm,35,Weapon offense,2
+1435,WEAPONS VIOLATION,UNLAWFUL SALE - DELIVERY OF FIREARM AT SCHOOL,0,Non-Index Offense,Unlawful Sale of a Firearm,35,Weapon offense,2
+143A,WEAPONS VIOLATION,UNLAWFUL POSS OF HANDGUN,0,Non-Index Offense,Unlawful Use of a Weapon,34,Weapon offense,2
+143B,WEAPONS VIOLATION,UNLAWFUL POSS OTHER FIREARM,0,Non-Index Offense,Unlawful Use of a Weapon,34,Weapon offense,2
+143C,WEAPONS VIOLATION,UNLAWFUL POSS AMMUNITION,0,Non-Index Offense,Unlawful Use of a Weapon,34,Weapon offense,2
+1450,WEAPONS VIOLATION,DEFACE IDENT MARKS OF FIREARM,0,Non-Index Offense,Gun Offense - Other,38,Weapon offense,2
+1460,WEAPONS VIOLATION,POSS FIREARM/AMMO:NO FOID CARD,0,Non-Index Offense,Gun Offense - Other,38,Weapon offense,2
+1512,PROSTITUTION,SOLICIT FOR PROSTITUTE,0,Non-Index Offense,Prostitution,27,Person offense,1
+1513,PROSTITUTION,SOLICIT FOR BUSINESS,0,Non-Index Offense,Prostitution,27,Person offense,1
+1526,PROSTITUTION,PATRONIZE JUVENILE PROSTITUTE,0,Non-Index Offense,Prostitution,27,Person offense,1
+1537,OFFENSE INVOLVING CHILDREN,POS: PORNOGRAPHIC PRINT,0,Non-Index Offense,Sex Offense - Other,31,Person offense,1
+1541,OBSCENITY,SALE / DISTRIBUTE OBSCENE MATERIAL TO MINOR,0,Non-Index Offense,Obscenity,28,Person offense,1
+1562,SEX OFFENSE,AGG CRIMINAL SEXUAL ABUSE,0,Non-Index Offense,Criminal Sexual Abuse,5,Person offense,1
+1565,SEX OFFENSE,INDECENT SOLICITATION OF A CHILD,0,Non-Index Offense,Indescent Solicitation of a Child,23,Person offense,1
+1566,SEX OFFENSE,INDECENT SOLICITATION OF AN ADULT,0,Non-Index Offense,Indescent Solicitation of an Adult,24,Person offense,1
+1581,SEX OFFENSE,NON-CONSENSUAL DISSEMINATION OF PRIVATE SEXUAL IMAGES,0,Non-Index Offense,Sex Offense - Other,31,Person offense,1
+1590,SEX OFFENSE,ATT AGG CRIMINAL SEXUAL ABUSE,0,Non-Index Offense,Criminal Sexual Abuse,5,Person offense,1
+1670,GAMBLING,GAME / AMUSEMENT DEVICE,0,Non-Index Offense,Gambling,68,Public order/other offense,5
+1710,OFFENSE INVOLVING CHILDREN,ENDANGERING LIFE / HEALTH OF CHILD,0,Non-Index Offense,Endangering the Life of a Child,32,Person offense,1
+1715,OFFENSE INVOLVING CHILDREN,SALE OF TOBACCO PRODUCTS TO MINOR,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
+1720,OFFENSE INVOLVING CHILDREN,CONTRIBUTE DELINQUENCY OF A CHILD,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
+1725,OFFENSE INVOLVING CHILDREN,CONTRIBUTE CRIM DELINQUENCY JUVENILE,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
+1751,OFFENSE INVOLVING CHILDREN,CRIM SEX ABUSE BY FAM MEMBER,0,Non-Index Offense,Criminal Sexual Abuse,5,Person offense,1
+1752,OFFENSE INVOLVING CHILDREN,AGG CRIM SEX ABUSE FAM MEMBER,0,Non-Index Offense,Criminal Sexual Abuse,5,Person offense,1
+1753,OFFENSE INVOLVING CHILDREN,SEX ASSLT OF CHILD BY FAM MBR,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
+1754,OFFENSE INVOLVING CHILDREN,AGG SEX ASSLT OF CHILD FAM MBR,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
+1792,KIDNAPPING,CHILD ABDUCTION / STRANGER,0,Non-Index Offense,Kidnapping,21,Person offense,1
+1811,NARCOTICS,POSS: CANNABIS 30GMS OR LESS,0,Non-Index Offense,Possession of Cannabis,52,Drug offense,4
+1812,NARCOTICS,POSS: CANNABIS MORE THAN 30GMS,0,Non-Index Offense,Possession of Cannabis,52,Drug offense,4
+1821,NARCOTICS,MANU/DEL:CANNABIS 10GM OR LESS,0,Non-Index Offense,Manufacture/Delivery of Cannabis,54,Drug offense,4
+1822,NARCOTICS,MANU/DEL:CANNABIS OVER 10 GMS,0,Non-Index Offense,Manufacture/Delivery of Cannabis,54,Drug offense,4
+1840,NARCOTICS,DELIVER CANNABIS TO PERSON <18,0,Non-Index Offense,Manufacture/Delivery of Cannabis,54,Drug offense,4
+2010,NARCOTICS,MANU/DELIVER:AMPHETAMINES,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
+2011,NARCOTICS,MANU/DELIVER:BARBITUATES,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
+2012,NARCOTICS,MANU/DELIVER:COCAINE,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
+2013,NARCOTICS,MANU/DELIVER: HEROIN(BRN/TAN),0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
+2014,NARCOTICS,MANU/DELIVER: HEROIN (WHITE),0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
+2015,NARCOTICS,MANU/DELIVER: HALLUCINOGEN,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
+2016,NARCOTICS,MANU/DELIVER:PCP,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
+2017,NARCOTICS,MANU/DELIVER:CRACK,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
+2018,NARCOTICS,MANU/DELIVER:SYNTHETIC DRUGS,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
+2019,NARCOTICS,MANU/DELIVER:HEROIN(BLACK TAR),0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
+2020,NARCOTICS,POSS: AMPHETAMINES,0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
+2021,NARCOTICS,POSS: BARBITUATES,0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
+2022,NARCOTICS,POSS: COCAINE,0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
+2023,NARCOTICS,POSS: HEROIN(BRN/TAN),0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
+2024,NARCOTICS,POSS: HEROIN(WHITE),0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
+2025,NARCOTICS,POSS: HALLUCINOGENS,0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
+2026,NARCOTICS,POSS: PCP,0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
+2027,NARCOTICS,POSS: CRACK,0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
+2028,NARCOTICS,POSS: SYNTHETIC DRUGS,0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
+2029,NARCOTICS,POSS: HEROIN(BLACK TAR),0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
+2030,NARCOTICS,MANU/DELIVER:LOOK-ALIKE DRUG,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
+2031,NARCOTICS,POSS: METHAMPHETAMINES,0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
+2032,NARCOTICS,MANU/DELIVER: METHAMPHETAMINES,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
+2033,NARCOTICS,MANU/POSS. W/INTENT TO DELIVER: SYNTHETIC MARIJUANA,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
+2034,NARCOTICS,POSSESSION - SYNTHETIC MARIJUANA,0,Non-Index Offense,Possession of Cannabis,53,Drug offense,4
+2040,NARCOTICS,POSS: LOOK-ALIKE DRUGS,0,Non-Index Offense,Possession of Cannabis,53,Drug offense,4
+2070,NARCOTICS,DEL CONT SUBS TO PERSON <18,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
+2080,NARCOTICS,CONT SUBS:FAIL TO MAINT RECORD,0,Non-Index Offense,Drug Offense - Other,56,Drug offense,4
+2090,NARCOTICS,ALTER / FORGE PRESCRIPTION,0,Non-Index Offense,Drug Offense - Other,56,Drug offense,4
+2092,NARCOTICS,SOLICIT NARCOTICS ON PUBLIC WAY,0,Non-Index Offense,Drug Offense - Other,56,Drug offense,4
+2110,NARCOTICS,POS: HYPODERMIC NEEDLE,0,Non-Index Offense,Drug Offense - Other,56,Drug offense,4
+2160,NARCOTICS,SALE / DELIVER - DRUG PARAPHERNALIA,0,Non-Index Offense,Drug Offense - Other,56,Drug offense,4
+2210,LIQUOR LAW VIOLATION,SELL / GIVE / DELIVER LIQUOR TO MINOR,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
+2895,PUBLIC PEACE VIOLATION,INTERFERE W/ EMERGENCY EQUIP,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
+2900,WEAPONS VIOLATION,UNLAWFUL USE / SALE OF AIR RIFLE,0,Non-Index Offense,Gun Offense - Other,38,Weapon offense,2
+3610,OTHER OFFENSE,INTERFERE W/ HIGHER EDUCATION,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
+3710,INTERFERENCE WITH PUBLIC OFFICER,RESIST / OBSTRUCT / DISARM OFFICER,0,Non-Index Offense,Resisting/Obstruction,60,Public order/other offense,5
+4255,KIDNAPPING,UNLAWFUL INTERFERE/VISITATION,0,Non-Index Offense,Kidnapping,21,Person offense,1
+4388,OTHER OFFENSE,VIO BAIL BOND: DOM VIOLENCE,0,Non-Index Offense,Violation of Bail Bond,70,Probation/Parole/Bail Violation,6
+4650,OTHER OFFENSE,SEX OFFENDER - FAIL TO REGISTER,0,Non-Index Offense,Failure to Register as a Sex Offender,66,Public order/other offense,5
+4651,OTHER OFFENSE,SEX OFFENDER - FAIL TO REGISTER NEW ADDRESS,0,Non-Index Offense,Failure to Register as a Sex Offender,66,Public order/other offense,5
+4652,OTHER OFFENSE,SEX OFFENDER - PROHIBITED ZONE,0,Non-Index Offense,Failure to Register as a Sex Offender,66,Public order/other offense,5
+5003,OTHER OFFENSE,OTHER ARSON / EXPLOSIVE INCIDENT,0,Non-Index Offense,Arson,39,Property offense,3
+5004,SEX OFFENSE,ATT CRIM SEXUAL ABUSE,0,Non-Index Offense,Criminal Sexual Abuse,5,Person offense,1
+500N,OTHER OFFENSE,ABUSE / NEGLECT - CARE FACILITY,0,Non-Index Offense,Person Offense - Other,22,Person offense,1
+501A,OTHER OFFENSE,ANIMAL ABUSE / NEGLECT,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
+502P,OTHER OFFENSE,FALSE / STOLEN / ALTERED TRP,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
+502R,OTHER OFFENSE,VEHICLE TITLE / REGISTRATION OFFENSE,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
+5110,OTHER OFFENSE,GUN OFFENDER - DUTY TO REGISTER,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
+5111,OTHER OFFENSE,GUN OFFENDER - ANNUAL REGISTRATION,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
+5112,OTHER OFFENSE,GUN OFFENDER - DUTY TO REPORT CHANGE OF INFORMATION,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
+5120,OTHER OFFENSE,ARSONIST - DUTY TO REGISTER,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
+5121,OTHER OFFENSE,ARSONIST - ANNUAL REGISTRATION,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
+5122,OTHER OFFENSE,ARSONIST - FAIL TO REGISTER NEW ADDRESS,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
+5130,OTHER OFFENSE,VIOLENT OFFENDER - DUTY TO REGISTER,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
+5131,OTHER OFFENSE,VIOLENT OFFENDER - ANNUAL REGISTRATION,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
+5132,OTHER OFFENSE,VIOLENT OFFENDER - FAIL TO REGISTER NEW ADDRESS,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
+0031A,ROBBERY,ARMED - HANDGUN,1,Violent Index Offense,Armed Robbery,17,Person offense,1
+0031B,ROBBERY,ARMED - OTHER FIREARM,1,Violent Index Offense,Armed Robbery,17,Person offense,1
 0110,HOMICIDE,FIRST DEGREE MURDER,1,Violent Index Offense,Murder - 1st Degree,1,Person offense,1
 0130,HOMICIDE,SECOND DEGREE MURDER,1,Violent Index Offense,Murder - 2nd Degree,2,Person offense,1
 0141,HOMICIDE,INVOLUNTARY MANSLAUGHTER,0,Non-Index Offense,Manslaugher/Reckless Homicide,3,Person offense,1
 0142,HOMICIDE,RECKLESS HOMICIDE,0,Non-Index Offense,Manslaugher/Reckless Homicide,3,Person offense,1
-0261,CRIM SEXUAL ASSAULT,AGGRAVATED: HANDGUN,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
 0261,CRIMINAL SEXUAL ASSAULT,AGGRAVATED - HANDGUN,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
-0262,CRIM SEXUAL ASSAULT,AGGRAVATED: OTHER FIREARM,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
 0262,CRIMINAL SEXUAL ASSAULT,AGGRAVATED - OTHER FIREARM,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
-0263,CRIM SEXUAL ASSAULT,AGGRAVATED: KNIFE/CUT INSTR,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
-0263,CRIMINAL SEXUAL ASSAULT,AGGRAVATED - KNIFE / CUTTING INSTRUMENT,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
-0263,CRIMINAL SEXUAL ASSAULT,AGGRAVATED: KNIFE / CUTTING INSTRUMENT,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
-0264,CRIM SEXUAL ASSAULT,AGGRAVATED: OTHER DANG WEAPON,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
 0264,CRIMINAL SEXUAL ASSAULT,AGGRAVATED - OTHER DANGEROUS WEAPON,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
-0265,CRIM SEXUAL ASSAULT,AGGRAVATED: OTHER,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
 0265,CRIMINAL SEXUAL ASSAULT,AGGRAVATED - OTHER,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
-0266,CRIM SEXUAL ASSAULT,PREDATORY,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
 0266,CRIMINAL SEXUAL ASSAULT,PREDATORY,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
-0271,CRIM SEXUAL ASSAULT,ATTEMPT AGG: HANDGUN,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
 0271,CRIMINAL SEXUAL ASSAULT,ATTEMPT AGGRAVATED - HANDGUN,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
 0272,CRIMINAL SEXUAL ASSAULT,ATTEMPT AGGRAVATED - OTHER FIREARM,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
-0273,CRIM SEXUAL ASSAULT,ATTEMPT AGG: KNIFE/CUT INSTR,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
 0273,CRIMINAL SEXUAL ASSAULT,ATTEMPT AGGRAVATED - KNIFE / CUTTING INSTRUMENT,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
-0274,CRIM SEXUAL ASSAULT,ATTEMPT AGG: OTHER DANG WEAPON,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
 0274,CRIMINAL SEXUAL ASSAULT,ATTEMPT AGGRAVATED - OTHER DANGEROUS WEAPON,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
-0275,CRIM SEXUAL ASSAULT,ATTEMPT AGG: OTHER,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
 0275,CRIMINAL SEXUAL ASSAULT,ATTEMPT AGGRAVATED - OTHER,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
-0281,CRIM SEXUAL ASSAULT,NON-AGGRAVATED,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
 0281,CRIMINAL SEXUAL ASSAULT,NON-AGGRAVATED,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
-0291,CRIM SEXUAL ASSAULT,ATTEMPT NON-AGGRAVATED,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
 0291,CRIMINAL SEXUAL ASSAULT,ATTEMPT NON-AGGRAVATED,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
-0312,ROBBERY,ARMED - KNIFE / CUTTING INSTRUMENT,1,Violent Index Offense,Armed Robbery,17,Person offense,1
-0312,ROBBERY,ARMED ROBBERY,1,Violent Index Offense,Armed Robbery,17,Person offense,1
-0312,ROBBERY,ARMED:KNIFE/CUTTING INSTRUMENT,1,Violent Index Offense,Armed Robbery,17,Person offense,1
-0313,ROBBERY,ARMED - OTHER DANGEROUS WEAPON,1,Violent Index Offense,Armed Robbery,17,Person offense,1
-0313,ROBBERY,ARMED: OTHER DANGEROUS WEAPON,1,Violent Index Offense,Armed Robbery,17,Person offense,1
-0031A,ROBBERY,ARMED - HANDGUN,1,Violent Index Offense,Armed Robbery,17,Person offense,1
-0031A,ROBBERY,ARMED: HANDGUN,1,Violent Index Offense,Armed Robbery,17,Person offense,1
-0031B,ROBBERY,ARMED - OTHER FIREARM,1,Violent Index Offense,Armed Robbery,17,Person offense,1
-0031B,ROBBERY,ARMED: OTHER FIREARM,1,Violent Index Offense,Armed Robbery,17,Person offense,1
-0320,ROBBERY,STRONG ARM - NO WEAPON,1,Violent Index Offense,Robbery,18,Person offense,1
-0320,ROBBERY,STRONGARM - NO WEAPON,1,Violent Index Offense,Robbery,18,Person offense,1
-0320,ROBBERY,STRONGARM: NO WEAPON,1,Violent Index Offense,Robbery,18,Person offense,1
 0325,ROBBERY,VEHICULAR HIJACKING,1,Violent Index Offense,Vehicular Hijacking,19,Person offense,1
 0326,ROBBERY,AGGRAVATED VEHICULAR HIJACKING,1,Violent Index Offense,Vehicular Hijacking,19,Person offense,1
 0330,ROBBERY,AGGRAVATED,1,Violent Index Offense,Robbery,18,Person offense,1
-0331,ROBBERY,ATTEMPT AGGRAVATED,1,Violent Index Offense,Robbery,18,Person offense,1
-0331,ROBBERY,ATTEMPT: AGGRAVATED,1,Violent Index Offense,Robbery,18,Person offense,1
-0334,ROBBERY,ATTEMPT ARMED - KNIFE / CUTTING INSTRUMENT,1,Violent Index Offense,Armed Robbery,17,Person offense,1
-0334,ROBBERY,ATTEMPT: ARMED-KNIFE/CUT INSTR,1,Violent Index Offense,Armed Robbery,17,Person offense,1
-0337,ROBBERY,ATTEMPT ARMED - OTHER DANGEROUS WEAPON,1,Violent Index Offense,Armed Robbery,17,Person offense,1
-0337,ROBBERY,ATTEMPT: ARMED-OTHER DANG WEAP,1,Violent Index Offense,Armed Robbery,17,Person offense,1
-033A,ROBBERY,ATTEMPT ARMED - HANDGUN,1,Violent Index Offense,Armed Robbery,17,Person offense,1
-033A,ROBBERY,ATTEMPT ARMED: HANDGUN,1,Violent Index Offense,Armed Robbery,17,Person offense,1
-033A,ROBBERY,ATTEMPT: ARMED-HANDGUN,1,Violent Index Offense,Armed Robbery,17,Person offense,1
-033B,ROBBERY,ATTEMPT ARMED - OTHER FIREARM,1,Violent Index Offense,Armed Robbery,17,Person offense,1
-033B,ROBBERY,ATTEMPT: ARMED-OTHER FIREARM,1,Violent Index Offense,Armed Robbery,17,Person offense,1
-0340,ROBBERY,ATTEMPT STRONG ARM - NO WEAPON,1,Violent Index Offense,Robbery,18,Person offense,1
-0340,ROBBERY,ATTEMPT STRONG ARM: NO WEAPON,1,Violent Index Offense,Robbery,18,Person offense,1
-0340,ROBBERY,ATTEMPT: STRONGARM-NO WEAPON,1,Violent Index Offense,Robbery,18,Person offense,1
-041A,BATTERY,AGGRAVATED - HANDGUN,1,Violent Index Offense,Aggravated Battery with a Firearm,6,Person offense,1
-041A,BATTERY,AGGRAVATED: HANDGUN,1,Violent Index Offense,Aggravated Battery with a Firearm,6,Person offense,1
-041B,BATTERY,AGGRAVATED - OTHER FIREARM,1,Violent Index Offense,Aggravated Battery with a Firearm,6,Person offense,1
-041B,BATTERY,AGGRAVATED: OTHER FIREARM,1,Violent Index Offense,Aggravated Battery with a Firearm,6,Person offense,1
-0420,BATTERY,AGGRAVATED - KNIFE / CUTTING INSTRUMENT,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0420,BATTERY,AGGRAVATED: KNIFE / CUTTING INSTRUMENT,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0420,BATTERY,AGGRAVATED:KNIFE/CUTTING INSTR,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0430,BATTERY,AGGRAVATED - OTHER DANGEROUS WEAPON,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0430,BATTERY,AGGRAVATED: OTHER DANG WEAPON,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0430,BATTERY,AGGRAVATED: OTHER DANGEROUS WEAPON,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0440,BATTERY,"""AGGRAVATED - HANDS, FISTS, FEET, NO / MINOR INJURY""",0,Non-Index Offense,Aggravated Battery,7,Person offense,1
-0440,BATTERY,AGG: HANDS/FIST/FEET NO/MINOR INJURY,0,Non-Index Offense,Aggravated Battery,7,Person offense,1
-0440,BATTERY,"AGGRAVATED - HANDS, FISTS, FEET, NO / MINOR INJURY",0,Non-Index Offense,Aggravated Battery,7,Person offense,1
-0440,BATTERY,AGGRAVATED: HANDS / FIST / FEET NO / MINOR INJURY,0,Non-Index Offense,Aggravated Battery,7,Person offense,1
-0450,BATTERY,AGGRAVATED PO: HANDGUN,1,Violent Index Offense,Aggravated Battery with a Firearm,6,Person offense,1
-0450,BATTERY,AGGRAVATED POLICE OFFICER - HANDGUN,1,Violent Index Offense,Aggravated Battery with a Firearm,6,Person offense,1
 0451,BATTERY,AGGRAVATED POLICE OFFICER - OTHER FIREARM,1,Violent Index Offense,Aggravated Battery with a Firearm,6,Person offense,1
-0452,BATTERY,AGGRAVATED PO: KNIFE/CUT INSTR,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0452,BATTERY,AGGRAVATED POLICE OFFICER - KNIFE / CUTTING INSTRUMENT,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0453,BATTERY,AGGRAVATED PO: OTHER DANG WEAP,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0453,BATTERY,AGGRAVATED PO: OTHER DANGEROUS WEAPON,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0453,BATTERY,AGGRAVATED POLICE OFFICER - OTHER DANGEROUS WEAPON,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0454,BATTERY,"""AGGRAVATED P.O. - HANDS, FISTS, FEET, NO / MINOR INJURY""",0,Non-Index Offense,Aggravated Battery,7,Person offense,1
-0454,BATTERY,AGG PO HANDS NO/MIN INJURY,0,Non-Index Offense,Aggravated Battery,7,Person offense,1
-0454,BATTERY,"AGGRAVATED P.O. - HANDS, FISTS, FEET, NO / MINOR INJURY",0,Non-Index Offense,Aggravated Battery,7,Person offense,1
 0460,BATTERY,SIMPLE,0,Non-Index Offense,Battery,8,Person offense,1
-0461,BATTERY,"""AGGRAVATED P.O. - HANDS, FISTS, FEET, SERIOUS INJURY""",1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0461,BATTERY,AGG PO HANDS ETC SERIOUS INJ,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0461,BATTERY,"AGGRAVATED P.O. - HANDS, FISTS, FEET, SERIOUS INJURY",1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0462,BATTERY,"""AGG. PROTECTED EMPLOYEE - HANDS, FISTS, FEET, SERIOUS INJURY""",1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0462,BATTERY,AGG PRO EMP HANDS SERIOUS INJ,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0462,BATTERY,"AGG. PROTECTED EMPLOYEE - HANDS, FISTS, FEET, SERIOUS INJURY",1,Violent Index Offense,Aggravated Battery,7,Person offense,1
 0470,PUBLIC PEACE VIOLATION,RECKLESS CONDUCT,0,Non-Index Offense,Reckless Conduct,13,Person offense,1
-0475,BATTERY,OF AN UNBORN CHILD,0,Non-Index Offense,Battery,8,Person offense,1
-0475,BATTERY,OF UNBORN CHILD,0,Non-Index Offense,Battery,8,Person offense,1
-0479,BATTERY,"""AGGRAVATED - HANDS, FISTS, FEET, SERIOUS INJURY""",1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0479,BATTERY,AGG: HANDS/FIST/FEET SERIOUS INJURY,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0479,BATTERY,"AGGRAVATED - HANDS, FISTS, FEET, SERIOUS INJURY",1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0479,BATTERY,AGGRAVATED: HANDS / FIST / FEET SERIOUS INJURY,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
 0480,BATTERY,AGGRAVATED PROTECTED EMPLOYEE - HANDGUN,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
 0481,BATTERY,AGGRAVATED PROTECTED EMPLOYEE - OTHER FIREARM,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0482,BATTERY,AGG PRO.EMP:KNIFE/CUTTING INST,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0482,BATTERY,AGGRAVATED PROTECTED EMPLOYEE - KNIFE / CUTTING INSTRUMENT,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0483,BATTERY,AGG PRO.EMP: OTHER DANG WEAPON,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0483,BATTERY,AGGRAVATED PROTECTED EMPLOYEE - OTHER DANGEROUS WEAPON,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0484,BATTERY,"""PROTECTED EMPLOYEE - HANDS, FISTS, FEET, NO / MINOR INJURY""",0,Non-Index Offense,Battery,8,Person offense,1
-0484,BATTERY,PRO EMP HANDS NO/MIN INJURY,0,Non-Index Offense,Battery,8,Person offense,1
-0484,BATTERY,"PROTECTED EMPLOYEE - HANDS, FISTS, FEET, NO / MINOR INJURY",0,Non-Index Offense,Battery,8,Person offense,1
-0484,BATTERY,PROTECTED EMPLOYEE: HANDS NO / MIN INJURY,0,Non-Index Offense,Battery,8,Person offense,1
 0485,BATTERY,AGGRAVATED OF A CHILD,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
 0486,BATTERY,DOMESTIC BATTERY SIMPLE,0,Non-Index Offense,Domestic Battery,10,Person offense,1
-0487,BATTERY,AGGRAVATED OF A UNBORN CHILD,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0487,BATTERY,AGGRAVATED OF AN UNBORN CHILD,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0488,BATTERY,AGGRAVATED DOMESTIC BATTERY - HANDGUN,1,Violent Index Offense,Aggravated Domestic Battery,9,Person offense,1
-0488,BATTERY,AGGRAVATED DOMESTIC BATTERY: HANDGUN,1,Violent Index Offense,Aggravated Domestic Battery,9,Person offense,1
 0489,BATTERY,AGGRAVATED DOMESTIC BATTERY - OTHER FIREARM,1,Violent Index Offense,Aggravated Domestic Battery,9,Person offense,1
 0490,RITUALISM,AGGRAVATED RITUAL MUTILATION - HANDGUN,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
 0491,RITUALISM,AGGRAVATED RITUAL MUTILATION - OTHER FIREARM,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
@@ -120,54 +195,8 @@
 0493,RITUALISM,AGGRAVATED RITUAL MUTILATION - OTHER DANGEROUS WEAPON,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
 0494,RITUALISM,AGGRAVATED RITUAL MUTILATION -HANDS / FEET NO / MINOR INJURY,0,Non-Index Offense,Aggravated Battery,7,Person offense,1
 0495,BATTERY,AGGRAVATED OF A SENIOR CITIZEN,1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0496,BATTERY,AGGRAVATED DOMESTIC BATTERY - KNIFE / CUTTING INSTRUMENT,1,Violent Index Offense,Aggravated Domestic Battery,9,Person offense,1
-0496,BATTERY,AGGRAVATED DOMESTIC BATTERY: KNIFE / CUTTING INSTSTRUMENT,1,Violent Index Offense,Aggravated Domestic Battery,9,Person offense,1
-0496,BATTERY,AGGRAVATED DOMESTIC BATTERY: KNIFE/CUTTING INST,1,Violent Index Offense,Aggravated Domestic Battery,9,Person offense,1
-0497,BATTERY,AGGRAVATED DOMESTIC BATTERY - OTHER DANGEROUS WEAPON,1,Violent Index Offense,Aggravated Domestic Battery,9,Person offense,1
-0497,BATTERY,AGGRAVATED DOMESTIC BATTERY: OTHER DANG WEAPON,1,Violent Index Offense,Aggravated Domestic Battery,9,Person offense,1
-0497,BATTERY,AGGRAVATED DOMESTIC BATTERY: OTHER DANGEROUS WEAPON,1,Violent Index Offense,Aggravated Domestic Battery,9,Person offense,1
-0498,BATTERY,"""AGG. DOMESTIC BATTERY - HANDS, FISTS, FEET, SERIOUS INJURY""",1,Violent Index Offense,Aggravated Domestic Battery,9,Person offense,1
-0498,BATTERY,"AGG. DOMESTIC BATTERY - HANDS, FISTS, FEET, SERIOUS INJURY",1,Violent Index Offense,Aggravated Domestic Battery,9,Person offense,1
-0498,BATTERY,AGGRAVATED DOMESTIC BATTERY: HANDS/FIST/FEET SERIOUS INJURY,1,Violent Index Offense,Aggravated Domestic Battery,9,Person offense,1
 0499,BATTERY,AGGRAVATED DOMESTIC BATTERY,1,Violent Index Offense,Aggravated Domestic Battery,9,Person offense,1
 0500,OTHER OFFENSE,EAVESDROPPING,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
-0501,OTHER OFFENSE,ANIMAL ABUSE / NEGLECT,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
-0501,OTHER OFFENSE,HAZARDOUS MATERIALS VIOLATION,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
-0502,OTHER OFFENSE,FALSE / STOLEN / ALTERED TRP,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
-0502,OTHER OFFENSE,TAMPER WITH MOTOR VEHICLE,0,Non-Index Offense,Vehicle Offense,71,Vehicle offense,7
-0502,OTHER OFFENSE,VEHICLE TITLE / REGISTRATION OFFENSE,0,Non-Index Offense,Vehicle Offense,71,Vehicle offense,7
-0510,RITUALISM,"""AGG. RITUAL MUTILATION - HANDS, FISTS, FEET, SERIOUS INJURY""",1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-0510,RITUALISM,"AGG. RITUAL MUTILATION - HANDS, FISTS, FEET, SERIOUS INJURY",1,Violent Index Offense,Aggravated Battery,7,Person offense,1
-051A,ASSAULT,AGGRAVATED - HANDGUN,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
-051A,ASSAULT,AGGRAVATED: HANDGUN,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
-051B,ASSAULT,AGGRAVATED - OTHER FIREARM,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
-051B,ASSAULT,AGGRAVATED: OTHER FIREARM,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
-0520,ASSAULT,AGGRAVATED - KNIFE / CUTTING INSTRUMENT,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
-0520,ASSAULT,AGGRAVATED:KNIFE/CUTTING INSTR,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
-0530,ASSAULT,AGGRAVATED - OTHER DANGEROUS WEAPON,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
-0530,ASSAULT,AGGRAVATED: OTHER DANG WEAPON,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
-0545,ASSAULT,"""PROTECTED EMPLOYEE - HANDS, FISTS, FEET, NO / MINOR INJURY""",0,Non-Index Offense,Assault,12,Person offense,1
-0545,ASSAULT,PRO EMP HANDS NO/MIN INJURY,0,Non-Index Offense,Assault,12,Person offense,1
-0545,ASSAULT,"PROTECTED EMPLOYEE - HANDS, FISTS, FEET, NO / MINOR INJURY",0,Non-Index Offense,Assault,12,Person offense,1
-0550,ASSAULT,AGGRAVATED PO: HANDGUN,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
-0550,ASSAULT,AGGRAVATED POLICE OFFICER - HANDGUN,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
-0551,ASSAULT,AGGRAVATED PO: OTHER FIREARM,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
-0551,ASSAULT,AGGRAVATED POLICE OFFICER - OTHER FIREARM,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
-0552,ASSAULT,AGGRAVATED PO:KNIFE/CUT INSTR,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
-0552,ASSAULT,AGGRAVATED POLICE OFFICER - KNIFE / CUTTING INSTRUMENT,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
-0553,ASSAULT,AGGRAVATED PO: OTHER DANG WEAP,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
-0553,ASSAULT,AGGRAVATED POLICE OFFICER - OTHER DANGEROUS WEAPON,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
-0554,ASSAULT,"""AGGRAVATED POLICE OFFICER - HANDS, FISTS, FEET, NO INJURY""",0,Non-Index Offense,Aggravated Assault,11,Person offense,1
-0554,ASSAULT,AGG PO HANDS NO/MIN INJURY,0,Non-Index Offense,Aggravated Assault,11,Person offense,1
-0554,ASSAULT,"AGGRAVATED POLICE OFFICER - HANDS, FISTS, FEET, NO INJURY",0,Non-Index Offense,Aggravated Assault,11,Person offense,1
-0555,ASSAULT,AGG PRO.EMP: HANDGUN,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
-0555,ASSAULT,AGGRAVATED PROTECTED EMPLOYEE - HANDGUN,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
-0556,ASSAULT,AGG PRO.EMP: OTHER FIREARM,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
-0556,ASSAULT,AGGRAVATED PROTECTED EMPLOYEE - OTHER FIREARM,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
-0557,ASSAULT,AGG PRO.EMP:KNIFE/CUTTING INST,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
-0557,ASSAULT,AGGRAVATED PROTECTED EMPLOYEE - KNIFE / CUTTING INSTRUMENT,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
-0558,ASSAULT,AGG PRO.EMP: OTHER DANG WEAPON,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
-0558,ASSAULT,AGGRAVATED PROTECTED EMPLOYEE - OTHER DANGEROUS WEAPON,1,Violent Index Offense,Aggravated Assault,11,Person offense,1
 0560,ASSAULT,SIMPLE,0,Non-Index Offense,Assault,12,Person offense,1
 0580,STALKING,SIMPLE,0,Non-Index Offense,Stalking,15,Person offense,1
 0581,STALKING,AGGRAVATED,0,Non-Index Offense,Aggravated Stalking,14,Person offense,1
@@ -191,43 +220,10 @@
 0870,THEFT,POCKET-PICKING,2,Property Index Offense,Theft,42,Property offense,3
 0880,THEFT,PURSE-SNATCHING,2,Property Index Offense,Theft,42,Property offense,3
 0890,THEFT,FROM BUILDING,2,Property Index Offense,Theft,42,Property offense,3
-0895,THEFT,FROM COIN-OP MACHINE/DEVICE,2,Property Index Offense,Theft,42,Property offense,3
-0895,THEFT,FROM COIN-OPERATED MACHINE OR DEVICE,2,Property Index Offense,Theft,42,Property offense,3
 0910,MOTOR VEHICLE THEFT,AUTOMOBILE,2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0915,MOTOR VEHICLE THEFT,"""TRUCK, BUS, MOTOR HOME""",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0915,MOTOR VEHICLE THEFT,"TRUCK, BUS, MOTOR HOME",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0917,MOTOR VEHICLE THEFT,"""CYCLE, SCOOTER, BIKE WITH VIN""",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0917,MOTOR VEHICLE THEFT,"CYCLE, SCOOTER, BIKE W-VIN",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0917,MOTOR VEHICLE THEFT,"CYCLE, SCOOTER, BIKE WITH VIN",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0918,MOTOR VEHICLE THEFT,"""CYCLE, SCOOTER, BIKE NO VIN""",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0918,MOTOR VEHICLE THEFT,"CYCLE, SCOOTER, BIKE NO VIN",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0920,MOTOR VEHICLE THEFT,ATT: AUTOMOBILE,2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0920,MOTOR VEHICLE THEFT,ATTEMPT - AUTOMOBILE,2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0925,MOTOR VEHICLE THEFT,"""ATTEMPT - TRUCK, BUS, MOTOR HOME""",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0925,MOTOR VEHICLE THEFT,"ATT: TRUCK, BUS, MOTOR HOME",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0925,MOTOR VEHICLE THEFT,"ATTEMPT - TRUCK, BUS, MOTOR HOME",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0927,MOTOR VEHICLE THEFT,"""ATTEMPT - CYCLE, SCOOTER, BIKE WITH VIN""",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0927,MOTOR VEHICLE THEFT,"ATTEMPT - CYCLE, SCOOTER, BIKE WITH VIN",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0927,MOTOR VEHICLE THEFT,"ATTEMPT: CYCLE, SCOOTER, BIKE W-VIN",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0928,MOTOR VEHICLE THEFT,"""ATTEMPT - CYCLE, SCOOTER, BIKE NO VIN""",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0928,MOTOR VEHICLE THEFT,"ATTEMPT - CYCLE, SCOOTER, BIKE NO VIN",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0928,MOTOR VEHICLE THEFT,"ATTEMPT: CYCLE, SCOOTER, BIKE NO VIN",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0930,MOTOR VEHICLE THEFT,THEFT / RECOVERY - AUTOMOBILE,2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0930,MOTOR VEHICLE THEFT,THEFT/RECOVERY: AUTOMOBILE,2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0935,MOTOR VEHICLE THEFT,"""THEFT / RECOVERY - TRUCK, BUS, MOBILE HOME""",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0935,MOTOR VEHICLE THEFT,"THEFT / RECOVERY - TRUCK, BUS, MOBILE HOME",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0935,MOTOR VEHICLE THEFT,"THEFT/RECOVERY: TRUCK,BUS,MHOME",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0937,MOTOR VEHICLE THEFT,"""THEFT / RECOVERY - CYCLE, SCOOTER, BIKE WITH VIN""",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0937,MOTOR VEHICLE THEFT,"THEFT / RECOVERY - CYCLE, SCOOTER, BIKE WITH VIN",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0937,MOTOR VEHICLE THEFT,"THEFT/RECOVERY: CYCLE, SCOOTER, BIKE W-VIN",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0938,MOTOR VEHICLE THEFT,"""THEFT / RECOVERY - CYCLE, SCOOTER, BIKE NO VIN""",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0938,MOTOR VEHICLE THEFT,"THEFT / RECOVERY - CYCLE, SCOOTER, BIKE NO VIN",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
-0938,MOTOR VEHICLE THEFT,"THEFT/RECOVERY: CYCLE, SCOOTER, BIKE NO VIN",2,Property Index Offense,Motor Vehicle Theft,45,Property offense,3
 1010,ARSON,BY EXPLOSIVE,2,Property Index Offense,Arson,39,Property offense,3
 1020,ARSON,BY FIRE,2,Property Index Offense,Arson,39,Property offense,3
 1025,ARSON,AGGRAVATED,2,Property Index Offense,Arson,39,Property offense,3
-1030,ARSON,POS: EXPLOSIVE/INCENDIARY DEV,0,Non-Index Offense,Arson,39,Property offense,3
-1030,ARSON,POSSESSION - EXPLOSIVE / INCENDIARY DEVICE,0,Non-Index Offense,Arson,39,Property offense,3
 1035,ARSON,POSSESSION - CHEMICAL / DRY-ICE DEVICE,0,Non-Index Offense,Arson,39,Property offense,3
 1050,HUMAN TRAFFICKING,COMMERCIAL SEX ACTS,1,Violent Index Offense,Human Traffkicking,20,Person offense,1
 1055,HUMAN TRAFFICKING,INVOLUNTARY SERVITUDE,1,Violent Index Offense,Human Traffkicking,20,Person offense,1
@@ -249,20 +245,6 @@
 1160,DECEPTIVE PRACTICE,ALTER COINS,0,Non-Index Offense,Fraud,46,Property offense,3
 1170,DECEPTIVE PRACTICE,IMPERSONATION,0,Non-Index Offense,Fraud,46,Property offense,3
 1185,DECEPTIVE PRACTICE,DECEPTIVE COLLECTION PRACTICES,0,Non-Index Offense,Fraud,46,Property offense,3
-1195,DECEPTIVE PRACTICE,FINAN EXPLOIT-ELDERLY/DISABLED,0,Non-Index Offense,Fraud,46,Property offense,3
-1195,DECEPTIVE PRACTICE,FINANCIAL EXPLOITATION OF AN ELDERLY OR DISABLED PERSON,0,Non-Index Offense,Fraud,46,Property offense,3
-1200,DECEPTIVE PRACTICE,STOLEN PROP: BUY/RECEIVE/POS.,0,Non-Index Offense,Fraud,46,Property offense,3
-1200,DECEPTIVE PRACTICE,STOLEN PROPERTY BUY / RECEIVE / POSSESS,0,Non-Index Offense,Fraud,46,Property offense,3
-1205,DECEPTIVE PRACTICE,"""THEFT BY LESSEE, NON-MOTOR VEHICLE""",0,Non-Index Offense,Fraud,46,Property offense,3
-1205,DECEPTIVE PRACTICE,"THEFT BY LESSEE, NON-MOTOR VEHICLE",0,Non-Index Offense,Fraud,46,Property offense,3
-1205,DECEPTIVE PRACTICE,"THEFT BY LESSEE,NON-VEH",0,Non-Index Offense,Fraud,46,Property offense,3
-1206,DECEPTIVE PRACTICE,"""THEFT BY LESSEE, MOTOR VEHICLE""",0,Non-Index Offense,Fraud,46,Property offense,3
-1206,DECEPTIVE PRACTICE,"THEFT BY LESSEE, MOTOR VEHICLE",0,Non-Index Offense,Fraud,46,Property offense,3
-1206,DECEPTIVE PRACTICE,"THEFT BY LESSEE,MOTOR VEH",0,Non-Index Offense,Fraud,46,Property offense,3
-1210,DECEPTIVE PRACTICE,THEFT OF LABOR / SERVICES,0,Non-Index Offense,Fraud,46,Property offense,3
-1210,DECEPTIVE PRACTICE,THEFT OF LABOR/SERVICES,0,Non-Index Offense,Fraud,46,Property offense,3
-1220,DECEPTIVE PRACTICE,THEFT OF LOST / MISLAID PROPERTY,0,Non-Index Offense,Fraud,46,Property offense,3
-1220,DECEPTIVE PRACTICE,THEFT OF LOST/MISLAID PROP,0,Non-Index Offense,Fraud,46,Property offense,3
 1230,DECEPTIVE PRACTICE,POSSESS KEYS OR DEVICE TO COIN MACHINE,0,Non-Index Offense,Fraud,46,Property offense,3
 1235,DECEPTIVE PRACTICE,UNLAWFUL USE OF RECORDED SOUND,0,Non-Index Offense,Fraud,46,Property offense,3
 1240,DECEPTIVE PRACTICE,UNLAWFUL USE OF A COMPUTER,0,Non-Index Offense,Fraud,46,Property offense,3
@@ -278,37 +260,13 @@
 1320,CRIMINAL DAMAGE,TO VEHICLE,0,Non-Index Offense,Criminal Damage to Vehicle,48,Property offense,3
 1330,CRIMINAL TRESPASS,TO LAND,0,Non-Index Offense,Criminal Damage to Property,47,Property offense,3
 1335,CRIMINAL TRESPASS,TO AIRPORT,0,Non-Index Offense,Criminal Damage to Property,47,Property offense,3
-1340,CRIMINAL DAMAGE,TO STATE SUP PROP,0,Non-Index Offense,Criminal Damage to Government Property,49,Property offense,3
-1340,CRIMINAL DAMAGE,TO STATE SUPPORTED PROPERTY,0,Non-Index Offense,Criminal Damage to Government Property,49,Property offense,3
 1345,CRIMINAL DAMAGE,TO CITY OF CHICAGO PROPERTY,0,Non-Index Offense,Criminal Damage to Government Property,49,Property offense,3
 1350,CRIMINAL TRESPASS,TO STATE SUP LAND,0,Non-Index Offense,Criminal Damage to Government Property,49,Property offense,3
 1360,CRIMINAL TRESPASS,TO VEHICLE,0,Non-Index Offense,Criminal Damage to Vehicle,48,Property offense,3
 1365,CRIMINAL TRESPASS,TO RESIDENCE,0,Non-Index Offense,Criminal Damage to Property,47,Property offense,3
 1370,CRIMINAL DAMAGE,TO FIRE FIGHT.APP.EQUIP,0,Non-Index Offense,Criminal Damage to Government Property,49,Property offense,3
 1375,CRIMINAL DAMAGE,INSTITUTIONAL VANDALISM,0,Non-Index Offense,Criminal Damage to Property,47,Property offense,3
-141A,WEAPONS VIOLATION,UNLAWFUL USE - HANDGUN,0,Non-Index Offense,Unlawful Use of a Weapon,34,Weapon offense,2
-141A,WEAPONS VIOLATION,UNLAWFUL USE HANDGUN,0,Non-Index Offense,Unlawful Use of a Weapon,34,Weapon offense,2
-141B,WEAPONS VIOLATION,UNLAWFUL USE - OTHER FIREARM,0,Non-Index Offense,Unlawful Use of a Weapon,34,Weapon offense,2
-141B,WEAPONS VIOLATION,UNLAWFUL USE OTHER FIREARM,0,Non-Index Offense,Unlawful Use of a Weapon,34,Weapon offense,2
-141C,WEAPONS VIOLATION,UNLAWFUL USE - OTHER DANGEROUS WEAPON,0,Non-Index Offense,Unlawful Use of a Weapon,34,Weapon offense,2
-141C,WEAPONS VIOLATION,UNLAWFUL USE OTHER DANG WEAPON,0,Non-Index Offense,Unlawful Use of a Weapon,34,Weapon offense,2
-142A,WEAPONS VIOLATION,UNLAWFUL SALE - HANDGUN,0,Non-Index Offense,Unlawful Sale of a Firearm,35,Weapon offense,2
-142A,WEAPONS VIOLATION,UNLAWFUL SALE HANDGUN,0,Non-Index Offense,Unlawful Use of a Weapon,34,Weapon offense,2
-142B,WEAPONS VIOLATION,UNLAWFUL SALE - OTHER FIREARM,0,Non-Index Offense,Unlawful Sale of a Firearm,35,Weapon offense,2
-142B,WEAPONS VIOLATION,UNLAWFUL SALE OTHER FIREARM,0,Non-Index Offense,Unlawful Use of a Weapon,34,Weapon offense,2
-1435,WEAPONS VIOLATION,UNLAWFUL SALE - DELIVERY OF FIREARM AT SCHOOL,0,Non-Index Offense,Unlawful Sale of a Firearm,35,Weapon offense,2
-1435,WEAPONS VIOLATION,UNLAWFUL SALE/DELIVERY OF FIREARM AT SCHOOL,0,Non-Index Offense,Unlawful Use of a Weapon,34,Weapon offense,2
-143A,WEAPONS VIOLATION,UNLAWFUL POSS OF HANDGUN,0,Non-Index Offense,Unlawful Use of a Weapon,34,Weapon offense,2
-143A,WEAPONS VIOLATION,UNLAWFUL POSSESSION - HANDGUN,0,Non-Index Offense,Unlawful Use of a Weapon,34,Weapon offense,2
-143B,WEAPONS VIOLATION,UNLAWFUL POSS OTHER FIREARM,0,Non-Index Offense,Unlawful Use of a Weapon,34,Weapon offense,2
-143B,WEAPONS VIOLATION,UNLAWFUL POSSESSION - OTHER FIREARM,0,Non-Index Offense,Unlawful Use of a Weapon,34,Weapon offense,2
-143C,WEAPONS VIOLATION,UNLAWFUL POSS AMMUNITION,0,Non-Index Offense,Unlawful Use of a Weapon,34,Weapon offense,2
-143C,WEAPONS VIOLATION,UNLAWFUL POSSESSION - AMMUNITION,0,Non-Index Offense,Unlawful Use of a Weapon,34,Weapon offense,2
 1440,WEAPONS VIOLATION,REGISTER OF SALES BY DEALER,0,Non-Index Offense,Gun Offense - Other,38,Weapon offense,2
-1450,WEAPONS VIOLATION,DEFACE IDENT MARKS OF FIREARM,0,Non-Index Offense,Gun Offense - Other,38,Weapon offense,2
-1450,WEAPONS VIOLATION,DEFACE IDENTIFICATION MARKS OF FIREARM,0,Non-Index Offense,Gun Offense - Other,38,Weapon offense,2
-1460,WEAPONS VIOLATION,POSS FIREARM/AMMO:NO FOID CARD,0,Non-Index Offense,Gun Offense - Other,38,Weapon offense,2
-1460,WEAPONS VIOLATION,POSSESS FIREARM / AMMUNITION - NO FOID CARD,0,Non-Index Offense,Gun Offense - Other,38,Weapon offense,2
 1475,WEAPONS VIOLATION,SALE OF METAL PIERCING BULLETS,0,Non-Index Offense,Gun Offense - Other,38,Weapon offense,2
 1476,WEAPONS VIOLATION,USE OF METAL PIERCING BULLETS,0,Non-Index Offense,Gun Offense - Other,38,Weapon offense,2
 1477,WEAPONS VIOLATION,RECKLESS FIREARM DISCHARGE,0,Non-Index Offense,Reckless Discharge of a Firearm,36,Weapon offense,2
@@ -321,48 +279,28 @@
 1507,PROSTITUTION,SOLICIT OFF PUBLIC WAY,0,Non-Index Offense,Prostitution,27,Person offense,1
 1510,PROSTITUTION,CAB OPERATION,0,Non-Index Offense,Prostitution,27,Person offense,1
 1511,PROSTITUTION,IN TAVERN,0,Non-Index Offense,Prostitution,27,Person offense,1
-1512,PROSTITUTION,SOLICIT FOR PROSTITUTE,0,Non-Index Offense,Prostitution,27,Person offense,1
-1512,PROSTITUTION,SOLICITING FOR A PROSTITUTE,0,Non-Index Offense,Prostitution,27,Person offense,1
-1513,PROSTITUTION,SOLICIT FOR BUSINESS,0,Non-Index Offense,Prostitution,27,Person offense,1
-1513,PROSTITUTION,SOLICITING FOR BUSINESS,0,Non-Index Offense,Prostitution,27,Person offense,1
 1515,PROSTITUTION,PANDERING,0,Non-Index Offense,Prostitution,27,Person offense,1
 1520,PROSTITUTION,KEEPING PLACE OF PROSTITUTION,0,Non-Index Offense,Prostitution,27,Person offense,1
 1521,PROSTITUTION,KEEPING PLACE OF JUVENILE PROSTITUTION,0,Non-Index Offense,Prostitution,27,Person offense,1
 1525,PROSTITUTION,PATRONIZING A PROSTITUTE,0,Non-Index Offense,Prostitution,27,Person offense,1
-1526,PROSTITUTION,PATRONIZE JUVENILE PROSTITUTE,0,Non-Index Offense,Prostitution,27,Person offense,1
-1526,PROSTITUTION,PATRONIZING A JUVENILE PROSTITUTE,0,Non-Index Offense,Prostitution,27,Person offense,1
 1530,PROSTITUTION,PIMPING,0,Non-Index Offense,Prostitution,27,Person offense,1
 1531,PROSTITUTION,JUVENILE PIMPING,0,Non-Index Offense,Prostitution,27,Person offense,1
 1535,OBSCENITY,OBSCENITY,0,Non-Index Offense,Obscenity,28,Person offense,1
 1536,PUBLIC INDECENCY,LICENSED PREMISE,0,Non-Index Offense,Public Indecency,29,Person offense,1
-1537,OFFENSE INVOLVING CHILDREN,POS: PORNOGRAPHIC PRINT,0,Non-Index Offense,Sex Offense - Other,31,Person offense,1
-1537,OFFENSE INVOLVING CHILDREN,POSSESSION OF PORNOGRAPHIC PRINT,0,Non-Index Offense,Sex Offense - Other,31,Person offense,1
 1540,OBSCENITY,OBSCENE MATTER,0,Non-Index Offense,Obscenity,28,Person offense,1
-1541,OBSCENITY,SALE / DISTRIBUTE OBSCENE MATERIAL TO MINOR,0,Non-Index Offense,Obscenity,28,Person offense,1
-1541,OBSCENITY,SALE/DIST OBSCENE MAT TO MINOR,0,Non-Index Offense,Obscenity,28,Person offense,1
 1542,OBSCENITY,SALE OF OBSCENE MATERIALS,0,Non-Index Offense,Obscenity,28,Person offense,1
 1544,SEX OFFENSE,SEXUAL EXPLOITATION OF A CHILD,0,Non-Index Offense,Sexual Exploitation of Children,25,Person offense,1
 1549,PROSTITUTION,OTHER PROSTITUTION OFFENSE,0,Non-Index Offense,Prostitution,27,Person offense,1
-1562,SEX OFFENSE,AGG CRIMINAL SEXUAL ABUSE,0,Non-Index Offense,Criminal Sexual Abuse,5,Person offense,1
-1562,SEX OFFENSE,AGGRAVATED CRIMINAL SEXUAL ABUSE,0,Non-Index Offense,Criminal Sexual Abuse,5,Person offense,1
 1563,SEX OFFENSE,CRIMINAL SEXUAL ABUSE,0,Non-Index Offense,Criminal Sexual Abuse,5,Person offense,1
 1564,SEX OFFENSE,CRIMINAL TRANSMISSION OF HIV,0,Non-Index Offense,Sex Offense - Other,31,Person offense,1
-1565,SEX OFFENSE,INDECENT SOLICITATION OF A CHILD,0,Non-Index Offense,Indescent Solicitation of a Child,23,Person offense,1
-1565,SEX OFFENSE,INDECENT SOLICITATION/CHILD,0,Non-Index Offense,Indescent Solicitation of a Child,23,Person offense,1
-1566,SEX OFFENSE,INDECENT SOLICITATION OF AN ADULT,0,Non-Index Offense,Indescent Solicitation of an Adult,24,Person offense,1
-1566,SEX OFFENSE,INDECENT SOLICITATION/ADULT,0,Non-Index Offense,Indescent Solicitation of an Adult,24,Person offense,1
 1570,SEX OFFENSE,PUBLIC INDECENCY,0,Non-Index Offense,Public Indecency,29,Person offense,1
 1572,SEX OFFENSE,ADULTRY,0,Non-Index Offense,Sex Offense - Other,31,Person offense,1
 1574,SEX OFFENSE,FORNICATION,0,Non-Index Offense,Sex Offense - Other,31,Person offense,1
 1576,SEX OFFENSE,BIGAMY,0,Non-Index Offense,Sex Offense - Other,31,Person offense,1
 1578,SEX OFFENSE,MARRYING A BIGAMIST,0,Non-Index Offense,Sex Offense - Other,31,Person offense,1
 1580,SEX OFFENSE,SEXUAL RELATIONS IN FAMILY,0,Non-Index Offense,Sex Offense - Other,31,Person offense,1
-1581,SEX OFFENSE,NON-CONSENSUAL DISSEMINATION OF PRIVATE SEXUAL IMAGES,0,Non-Index Offense,Sex Offense - Other,31,Person offense,1
-1581,SEX OFFENSE,NON-CONSENSUAL DISSEMINATION PRIVATE SEXUAL IMAGES,0,Non-Index Offense,Sex Offense - Other,31,Person offense,1
 1582,OFFENSE INVOLVING CHILDREN,CHILD PORNOGRAPHY,0,Non-Index Offense,Child Pornography,30,Person offense,1
 1585,SEX OFFENSE,OTHER,0,Non-Index Offense,Sex Offense - Other,31,Person offense,1
-1590,SEX OFFENSE,ATT AGG CRIMINAL SEXUAL ABUSE,0,Non-Index Offense,Criminal Sexual Abuse,5,Person offense,1
-1590,SEX OFFENSE,ATTEMPT AGGRAVATED CRIMINAL SEXUAL ABUSE,0,Non-Index Offense,Criminal Sexual Abuse,5,Person offense,1
 1610,GAMBLING,BOOKMAKING / HORSES,0,Non-Index Offense,Gambling,68,Public order/other offense,5
 1611,GAMBLING,BOOKMAKING / SPORTS,0,Non-Index Offense,Gambling,68,Public order/other offense,5
 1620,GAMBLING,BOLITA OR BOLI PUL / OFFICE,0,Non-Index Offense,Gambling,68,Public order/other offense,5
@@ -381,8 +319,6 @@
 1650,GAMBLING,VIOLATION OF CHARITABLE GAME ACT,0,Non-Index Offense,Gambling,68,Public order/other offense,5
 1651,GAMBLING,GAME/CARDS,0,Non-Index Offense,Gambling,68,Public order/other offense,5
 1661,GAMBLING,GAME/DICE,0,Non-Index Offense,Gambling,68,Public order/other offense,5
-1670,GAMBLING,GAME / AMUSEMENT DEVICE,0,Non-Index Offense,Gambling,68,Public order/other offense,5
-1670,GAMBLING,GAME/AMUSEMENT DEVICE,0,Non-Index Offense,Gambling,68,Public order/other offense,5
 1680,GAMBLING,OTHER,0,Non-Index Offense,Gambling,68,Public order/other offense,5
 1681,GAMBLING,LOTTERY / PARLAY CARDS,0,Non-Index Offense,Gambling,68,Public order/other offense,5
 1682,OTHER OFFENSE,ANIMAL FIGHTING,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
@@ -394,118 +330,24 @@
 1695,GAMBLING,POLICY / PRESS,0,Non-Index Offense,Gambling,68,Public order/other offense,5
 1696,GAMBLING,POLICY / WHEEL,0,Non-Index Offense,Gambling,68,Public order/other offense,5
 1697,GAMBLING,POLICY / OTHER,0,Non-Index Offense,Gambling,68,Public order/other offense,5
-1710,OFFENSE INVOLVING CHILDREN,ENDANGERING LIFE / HEALTH OF CHILD,0,Non-Index Offense,Endangering the Life of a Child,32,Person offense,1
-1710,OFFENSE INVOLVING CHILDREN,ENDANGERING LIFE/HEALTH CHILD,0,Non-Index Offense,Endangering the Life of a Child,32,Person offense,1
-1715,OFFENSE INVOLVING CHILDREN,SALE OF TOBACCO PRODUCTS TO MINOR,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
-1715,OFFENSE INVOLVING CHILDREN,SALE TOBACCO PRODUCTS TO MINOR,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
-1720,OFFENSE INVOLVING CHILDREN,CONTRIBUTE DELINQUENCY OF A CHILD,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
-1720,OFFENSE INVOLVING CHILDREN,CONTRIBUTE TO THE DELINQUENCY OF CHILD,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
-1725,OFFENSE INVOLVING CHILDREN,CONTRIBUTE CRIM DELINQUENCY JUVENILE,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
-1725,OFFENSE INVOLVING CHILDREN,CONTRIBUTE TO THE CRIMINAL DELINQUENCY OF CHILD,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
 1750,OFFENSE INVOLVING CHILDREN,CHILD ABUSE,0,Non-Index Offense,Child Abuse/Abandonment,33,Person offense,1
-1751,OFFENSE INVOLVING CHILDREN,CRIM SEX ABUSE BY FAM MEMBER,0,Non-Index Offense,Criminal Sexual Abuse,5,Person offense,1
-1751,OFFENSE INVOLVING CHILDREN,CRIMINAL SEXUAL ABUSE BY FAMILY MEMBER,0,Non-Index Offense,Criminal Sexual Abuse,5,Person offense,1
-1752,OFFENSE INVOLVING CHILDREN,AGG CRIM SEX ABUSE FAM MEMBER,0,Non-Index Offense,Criminal Sexual Abuse,5,Person offense,1
-1752,OFFENSE INVOLVING CHILDREN,AGGRAVATED CRIMINAL SEXUAL ABUSE BY FAMILY MEMBER,0,Non-Index Offense,Criminal Sexual Abuse,5,Person offense,1
-1753,OFFENSE INVOLVING CHILDREN,SEX ASSLT OF CHILD BY FAM MBR,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
-1753,OFFENSE INVOLVING CHILDREN,SEXUAL ASSAULT OF CHILD BY FAMILY MEMBER,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
-1754,OFFENSE INVOLVING CHILDREN,AGG SEX ASSLT OF CHILD FAM MBR,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
-1754,OFFENSE INVOLVING CHILDREN,AGGRAVATED SEXUAL ASSAULT OF CHILD BY FAMILY MEMBER,1,Violent Index Offense,Criminal Sexual Assault,4,Person offense,1
 1755,OFFENSE INVOLVING CHILDREN,CHILD ABANDONMENT,0,Non-Index Offense,Child Abuse/Abandonment,33,Person offense,1
 1775,OFFENSE INVOLVING CHILDREN,SALE OF TRAVEL TICKET TO MINOR,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
 1780,OFFENSE INVOLVING CHILDREN,OTHER OFFENSE,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
 1790,OFFENSE INVOLVING CHILDREN,CHILD ABDUCTION,0,Non-Index Offense,Child Abuse/Abandonment,33,Person offense,1
 1791,OFFENSE INVOLVING CHILDREN,HARBOR RUNAWAY,0,Non-Index Offense,Child Abuse/Abandonment,33,Person offense,1
-1792,KIDNAPPING,CHILD ABDUCTION / STRANGER,0,Non-Index Offense,Kidnapping,21,Person offense,1
-1792,KIDNAPPING,CHILD ABDUCTION/STRANGER,0,Non-Index Offense,Kidnapping,21,Person offense,1
-1811,NARCOTICS,POSS: CANNABIS 30GMS OR LESS,0,Non-Index Offense,Possession of Cannabis,52,Drug offense,4
-1811,NARCOTICS,POSSESS - CANNABIS 30 GRAMS OR LESS,0,Non-Index Offense,Possession of Cannabis,52,Drug offense,4
-1812,NARCOTICS,POSS: CANNABIS MORE THAN 30GMS,0,Non-Index Offense,Possession of Cannabis,52,Drug offense,4
-1812,NARCOTICS,POSSESS - CANNABIS MORE THAN 30 GRAMS,0,Non-Index Offense,Possession of Cannabis,52,Drug offense,4
-1821,NARCOTICS,MANU/DEL:CANNABIS 10GM OR LESS,0,Non-Index Offense,Manufacture/Delivery of Cannabis,54,Drug offense,4
-1821,NARCOTICS,MANUFACTURE / DELIVER - CANNABIS 10 GRAMS OR LESS,0,Non-Index Offense,Manufacture/Delivery of Cannabis,54,Drug offense,4
-1822,NARCOTICS,MANU/DEL:CANNABIS OVER 10 GMS,0,Non-Index Offense,Manufacture/Delivery of Cannabis,54,Drug offense,4
-1822,NARCOTICS,MANUFACTURE / DELIVER - CANNABIS OVER 10 GRAMS,0,Non-Index Offense,Manufacture/Delivery of Cannabis,54,Drug offense,4
-1840,NARCOTICS,DELIVER CANNABIS TO PERSON <18,0,Non-Index Offense,Manufacture/Delivery of Cannabis,54,Drug offense,4
-1840,NARCOTICS,DELIVER CANNABIS TO PERSON UNDER 18,0,Non-Index Offense,Manufacture/Delivery of Cannabis,54,Drug offense,4
 1850,NARCOTICS,CANNABIS PLANT,0,Non-Index Offense,Manufacture/Delivery of Cannabis,54,Drug offense,4
 1860,NARCOTICS,CALCULATED CANNABIS CONSPIRACY,0,Non-Index Offense,Manufacture/Delivery of Cannabis,54,Drug offense,4
 1900,OTHER NARCOTIC VIOLATION,INTOXICATING COMPOUNDS,0,Non-Index Offense,Drug Offense - Other,56,Drug offense,4
-2010,NARCOTICS,MANU/DELIVER:AMPHETAMINES,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2010,NARCOTICS,MANUFACTURE / DELIVER - AMPHETAMINES,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2011,NARCOTICS,MANU/DELIVER:BARBITUATES,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2011,NARCOTICS,MANUFACTURE / DELIVER - BARBITURATES,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2012,NARCOTICS,MANU/DELIVER:COCAINE,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2012,NARCOTICS,MANUFACTURE / DELIVER - COCAINE,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2013,NARCOTICS,MANU/DELIVER: HEROIN(BRN/TAN),0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2013,NARCOTICS,MANUFACTURE / DELIVER - HEROIN (TAN / BROWN TAR),0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2014,NARCOTICS,MANU/DELIVER: HEROIN (WHITE),0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2014,NARCOTICS,MANUFACTURE / DELIVER -  HEROIN (WHITE),0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2015,NARCOTICS,MANU/DELIVER: HALLUCINOGEN,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2015,NARCOTICS,MANUFACTURE / DELIVER - HALLUCINOGEN,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2016,NARCOTICS,MANU/DELIVER:PCP,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2016,NARCOTICS,MANUFACTURE / DELIVER - PCP,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2017,NARCOTICS,MANU/DELIVER:CRACK,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2017,NARCOTICS,MANUFACTURE / DELIVER - CRACK,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2018,NARCOTICS,MANU/DELIVER:SYNTHETIC DRUGS,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2018,NARCOTICS,MANUFACTURE / DELIVER - SYNTHETIC DRUGS,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2019,NARCOTICS,MANU/DELIVER:HEROIN(BLACK TAR),0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2019,NARCOTICS,MANUFACTURE / DELIVER - HEROIN (BLACK TAR),0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2020,NARCOTICS,POSS: AMPHETAMINES,0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
-2020,NARCOTICS,POSSESS - AMPHETAMINES,0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
-2021,NARCOTICS,POSS: BARBITUATES,0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
-2021,NARCOTICS,POSSESS - BARBITURATES,0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
-2022,NARCOTICS,POSS: COCAINE,0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
-2022,NARCOTICS,POSSESS - COCAINE,0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
-2023,NARCOTICS,POSS: HEROIN(BRN/TAN),0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
-2023,NARCOTICS,POSSESS - HEROIN (TAN / BROWN TAR),0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
-2024,NARCOTICS,POSS: HEROIN(WHITE),0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
-2024,NARCOTICS,POSSESS - HEROIN (WHITE),0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
-2025,NARCOTICS,POSS: HALLUCINOGENS,0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
-2025,NARCOTICS,POSSESS - HALLUCINOGENS,0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
-2026,NARCOTICS,POSS: PCP,0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
-2026,NARCOTICS,POSSESS - PCP,0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
-2027,NARCOTICS,POSS: CRACK,0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
-2027,NARCOTICS,POSSESS - CRACK,0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
-2028,NARCOTICS,POSS: SYNTHETIC DRUGS,0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
-2028,NARCOTICS,POSSESS - SYNTHETIC DRUGS,0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
-2029,NARCOTICS,POSS: HEROIN(BLACK TAR),0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
-2029,NARCOTICS,POSSESS - HEROIN (BLACK TAR),0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
-2030,NARCOTICS,MANU/DELIVER:LOOK-ALIKE DRUG,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2030,NARCOTICS,MANUFACTURE / DELIVER - LOOK-ALIKE DRUG,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2031,NARCOTICS,POSS: METHAMPHETAMINES,0,Non-Index Offense,Possession of a Controlled Substance,53,Drug offense,4
-2031,NARCOTICS,POSSESS - METHAMPHETAMINE,0,Non-Index Offense,Possession of a Controlled Substance,54,Drug offense,4
-2032,NARCOTICS,MANU/DELIVER: METHAMPHETAMINES,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2032,NARCOTICS,MANUFACTURE / DELIVER - METHAMPHETAMINE,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2033,NARCOTICS,MANU/POSS. W/INTENT TO DELIVER: SYNTHETIC MARIJUANA,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2033,NARCOTICS,MANUFACTURE / DELIVER - SYNTHETIC MARIJUANA,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2034,NARCOTICS,POSSESSION - SYNTHETIC MARIJUANA,0,Non-Index Offense,Possession of Cannabis,53,Drug offense,4
-2034,NARCOTICS,POSSESSION: SYNTHETIC MARIJUANA,0,Non-Index Offense,Possession of Cannabis,53,Drug offense,4
-2040,NARCOTICS,POSS: LOOK-ALIKE DRUGS,0,Non-Index Offense,Possession of Cannabis,53,Drug offense,4
-2040,NARCOTICS,POSSESS - LOOK-ALIKE DRUGS,0,Non-Index Offense,Possession of a Controlled Substance,54,Drug offense,4
 2050,NARCOTICS,CRIMINAL DRUG CONSPIRACY,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
 2060,NARCOTICS,FAILURE TO REGISTER LICENSE - CONTROLLED SUBSTANCES,0,Non-Index Offense,Drug Offense - Other,56,Drug offense,4
-2070,NARCOTICS,DEL CONT SUBS TO PERSON <18,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2070,NARCOTICS,DELIVER CONTROLLED SUBSTANCES TO PERSON UNDER 18,0,Non-Index Offense,Manufacture/Delivery of Controlled Substance,55,Drug offense,4
-2080,NARCOTICS,CONT SUBS:FAIL TO MAINT RECORD,0,Non-Index Offense,Drug Offense - Other,56,Drug offense,4
-2080,NARCOTICS,FAILURE TO MAINTAIN RECORDS - CONTROLLED SUBSTANCES,0,Non-Index Offense,Drug Offense - Other,56,Drug offense,4
-2090,NARCOTICS,ALTER / FORGE PRESCRIPTION,0,Non-Index Offense,Drug Offense - Other,56,Drug offense,4
-2090,NARCOTICS,ALTER/FORGE PRESCRIPTION,0,Non-Index Offense,Drug Offense - Other,56,Drug offense,4
 2091,NARCOTICS,FORFEIT PROPERTY,0,Non-Index Offense,Drug Offense - Other,56,Drug offense,4
-2092,NARCOTICS,SOLICIT NARCOTICS ON PUBLIC WAY,0,Non-Index Offense,Drug Offense - Other,56,Drug offense,4
-2092,NARCOTICS,SOLICIT NARCOTICS ON PUBLICWAY,0,Non-Index Offense,Drug Offense - Other,56,Drug offense,4
 2093,NARCOTICS,FOUND SUSPECT NARCOTICS,0,Non-Index Offense,Drug Offense - Other,56,Drug offense,4
 2094,NARCOTICS,ATTEMPT POSSESSION CANNABIS,0,Non-Index Offense,Possession of Cannabis,53,Drug offense,4
 2095,NARCOTICS,ATTEMPT POSSESSION NARCOTICS,0,Non-Index Offense,Possession of a Controlled Substance,54,Drug offense,4
-2110,NARCOTICS,POS: HYPODERMIC NEEDLE,0,Non-Index Offense,Drug Offense - Other,56,Drug offense,4
-2110,NARCOTICS,POSSESS - HYPODERMIC NEEDLE,0,Non-Index Offense,Drug Offense - Other,56,Drug offense,4
 2111,NARCOTICS,SALE / DELIVER - HYPODERMIC NEEDLE,0,Non-Index Offense,Drug Offense - Other,56,Drug offense,4
 2120,NARCOTICS,FAILURE TO KEEP HYPODERMIC RECORDS,0,Non-Index Offense,Drug Offense - Other,56,Drug offense,4
-2160,NARCOTICS,SALE / DELIVER - DRUG PARAPHERNALIA,0,Non-Index Offense,Drug Offense - Other,56,Drug offense,4
-2160,NARCOTICS,SALE/DEL DRUG PARAPHERNALIA,0,Non-Index Offense,Drug Offense - Other,56,Drug offense,4
 2170,NARCOTICS,POSSESSION OF DRUG EQUIPMENT,0,Non-Index Offense,Drug Offense - Other,56,Drug offense,4
-2210,LIQUOR LAW VIOLATION,SELL / GIVE / DELIVER LIQUOR TO MINOR,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
-2210,LIQUOR LAW VIOLATION,SELL/GIVE/DEL LIQUOR TO MINOR,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
 2220,LIQUOR LAW VIOLATION,ILLEGAL POSSESSION BY MINOR,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
 2230,LIQUOR LAW VIOLATION,ILLEGAL CONSUMPTION BY MINOR,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
 2240,LIQUOR LAW VIOLATION,MINOR MISREPRESENT AGE,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
@@ -522,20 +364,12 @@
 2860,PUBLIC PEACE VIOLATION,FALSE POLICE REPORT,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
 2870,PUBLIC PEACE VIOLATION,PEEPING TOM,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
 2890,PUBLIC PEACE VIOLATION,OTHER VIOLATION,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
-2895,PUBLIC PEACE VIOLATION,INTERFERE W/ EMERGENCY EQUIP,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
-2895,PUBLIC PEACE VIOLATION,INTERFERE WITH EMERGENCY EQUIPMENT,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
 2896,PUBLIC PEACE VIOLATION,TIRE DEFLATION DEVICE DEPLOYMENT,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
-2900,WEAPONS VIOLATION,UNLAWFUL USE / SALE OF AIR RIFLE,0,Non-Index Offense,Gun Offense - Other,38,Weapon offense,2
-2900,WEAPONS VIOLATION,UNLAWFUL USE/SALE AIR RIFLE,0,Non-Index Offense,Gun Offense - Other,38,Weapon offense,2
 3000,PUBLIC PEACE VIOLATION,SELL / ADVERTISE FIREWORKS,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
 3100,PUBLIC PEACE VIOLATION,MOB ACTION,0,Non-Index Offense,Mob Action,58,Public order/other offense,5
 3200,PUBLIC PEACE VIOLATION,ARMED VIOLENCE,0,Non-Index Offense,Armed Violence,59,Public order/other offense,5
 3300,PUBLIC PEACE VIOLATION,PUBLIC DEMONSTRATION,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
 3400,PUBLIC PEACE VIOLATION,LOOTING,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
-3610,OTHER OFFENSE,INTERFERE W/ HIGHER EDUCATION,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
-3610,OTHER OFFENSE,INTERFERE WITH HIGHER EDUCATION,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
-3710,INTERFERENCE WITH PUBLIC OFFICER,RESIST / OBSTRUCT / DISARM OFFICER,0,Non-Index Offense,Resisting/Obstruction,60,Public order/other offense,5
-3710,INTERFERENCE WITH PUBLIC OFFICER,RESIST/OBSTRUCT/DISARM OFFICER,0,Non-Index Offense,Resisting/Obstruction,60,Public order/other offense,5
 3720,INTERFERENCE WITH PUBLIC OFFICER,REFUSING TO AID AN OFFICER,0,Non-Index Offense,Resisting/Obstruction,60,Public order/other offense,5
 3730,INTERFERENCE WITH PUBLIC OFFICER,OBSTRUCTING JUSTICE,0,Non-Index Offense,Resisting/Obstruction,60,Public order/other offense,5
 3731,INTERFERENCE WITH PUBLIC OFFICER,OBSTRUCTING IDENTIFICATION,0,Non-Index Offense,Resisting/Obstruction,60,Public order/other offense,5
@@ -557,24 +391,14 @@
 4220,KIDNAPPING,AGGRAVATED,0,Non-Index Offense,Kidnapping,21,Person offense,1
 4230,KIDNAPPING,UNLAWFUL RESTRAINT,0,Non-Index Offense,Kidnapping,21,Person offense,1
 4240,KIDNAPPING,FORCIBLE DETENTION,0,Non-Index Offense,Kidnapping,21,Person offense,1
-4255,KIDNAPPING,UNLAWFUL INTERFERE/VISITATION,0,Non-Index Offense,Kidnapping,21,Person offense,1
-4255,KIDNAPPING,UNLAWFUL VISITATION INTERFERENCE,0,Non-Index Offense,Kidnapping,21,Person offense,1
 4310,OTHER OFFENSE,POSSESSION OF BURGLARY TOOLS,0,Non-Index Offense,Possession of Burglary Tools,50,Property offense,3
 4386,OTHER OFFENSE,VIOLATION OF CIVIL NO CONTACT ORDER,0,Non-Index Offense,Violation of Order of Protection,16,Person offense,1
 4387,OTHER OFFENSE,VIOLATE ORDER OF PROTECTION,0,Non-Index Offense,Violation of Order of Protection,16,Person offense,1
-4388,OTHER OFFENSE,VIO BAIL BOND: DOM VIOLENCE,0,Non-Index Offense,Violation of Bail Bond,70,Probation/Parole/Bail Violation,6
-4388,OTHER OFFENSE,VIOLATION OF BAIL BOND - DOMESTIC VIOLENCE,0,Non-Index Offense,Violation of Bail Bond,70,Probation/Parole/Bail Violation,6
 4389,OTHER OFFENSE,VIOLATION GPS MONITORING DEVICE,0,Non-Index Offense,Violation of Bail Bond,70,Probation/Parole/Bail Violation,6
 4410,OTHER OFFENSE,DESTRUCTION OF DRAFT CARD,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
 4420,OTHER OFFENSE,CRIMINAL FORTIFICATION,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
 4510,OTHER OFFENSE,PROBATION VIOLATION,0,Non-Index Offense,Probation/Parole Violation,69,Probation/Parole/Bail Violation,6
 4625,OTHER OFFENSE,PAROLE VIOLATION,0,Non-Index Offense,Probation/Parole Violation,69,Probation/Parole/Bail Violation,6
-4650,OTHER OFFENSE,SEX OFFENDER - FAIL TO REGISTER,0,Non-Index Offense,Failure to Register as a Sex Offender,66,Public order/other offense,5
-4650,OTHER OFFENSE,SEX OFFENDER: FAIL TO REGISTER,0,Non-Index Offense,Failure to Register as a Sex Offender,66,Public order/other offense,5
-4651,OTHER OFFENSE,SEX OFFENDER - FAIL TO REGISTER NEW ADDRESS,0,Non-Index Offense,Failure to Register as a Sex Offender,66,Public order/other offense,5
-4651,OTHER OFFENSE,SEX OFFENDER: FAIL REG NEW ADD,0,Non-Index Offense,Failure to Register as a Sex Offender,66,Public order/other offense,5
-4652,OTHER OFFENSE,SEX OFFENDER - PROHIBITED ZONE,0,Non-Index Offense,Failure to Register as a Sex Offender,66,Public order/other offense,5
-4652,OTHER OFFENSE,SEX OFFENDER: PROHIBITED ZONE,0,Non-Index Offense,Failure to Register as a Sex Offender,66,Public order/other offense,5
 4740,OTHER OFFENSE,UNLAWFUL USE OF BODY ARMOR,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
 4750,OTHER OFFENSE,DISCLOSE DOMESTIC VIOLENCE VICTIM LOCATION,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
 4800,OTHER OFFENSE,MONEY LAUNDERING,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
@@ -583,44 +407,14 @@
 5000,OTHER OFFENSE,OTHER CRIME AGAINST PERSON,0,Non-Index Offense,Person Offense - Other,22,Person offense,1
 5001,OTHER OFFENSE,OTHER CRIME INVOLVING PROPERTY,0,Non-Index Offense,Property Offense - Other,51,Property offense,3
 5002,OTHER OFFENSE,OTHER VEHICLE OFFENSE,0,Non-Index Offense,Vehicle Offense,71,Vehicle offense,7
-5003,OTHER OFFENSE,OTHER ARSON / EXPLOSIVE INCIDENT,0,Non-Index Offense,Arson,39,Property offense,3
-5003,OTHER OFFENSE,OTHER ARSON/EXPLOSIVE INCIDENT,0,Non-Index Offense,Arson,39,Property offense,3
-5004,SEX OFFENSE,ATT CRIM SEXUAL ABUSE,0,Non-Index Offense,Criminal Sexual Abuse,5,Person offense,1
-5004,SEX OFFENSE,ATTEMPT CRIMINAL SEXUAL ABUSE,0,Non-Index Offense,Criminal Sexual Abuse,5,Person offense,1
 5007,OTHER OFFENSE,OTHER WEAPONS VIOLATION,0,Non-Index Offense,Gun Offense - Other,38,Weapon offense,2
 5008,OTHER OFFENSE,FIREARM REGISTRATION VIOLATION,0,Non-Index Offense,Gun Offense - Other,38,Weapon offense,2
 5009,OTHER OFFENSE,VIOLATION OF SMOKING BAN,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
 500E,OTHER OFFENSE,EAVESDROPPING,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
-500N,OTHER OFFENSE,ABUSE / NEGLECT - CARE FACILITY,0,Non-Index Offense,Person Offense - Other,22,Person offense,1
-500N,OTHER OFFENSE,ABUSE/NEGLECT: CARE FACILITY,0,Non-Index Offense,Person Offense - Other,22,Person offense,1
 5011,OTHER OFFENSE,LICENSE VIOLATION,0,Non-Index Offense,Vehicle Offense,71,Vehicle offense,7
 5013,OTHER OFFENSE,VIOLATION OF SUMMARY CLOSURE,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
-501A,OTHER OFFENSE,ANIMAL ABUSE / NEGLECT,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
-501A,OTHER OFFENSE,ANIMAL ABUSE/NEGLECT,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
 501H,OTHER OFFENSE,HAZARDOUS MATERIALS VIOLATION,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
-502P,OTHER OFFENSE,FALSE / STOLEN / ALTERED TRP,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
-502P,OTHER OFFENSE,FALSE/STOLEN/ALTERED TRP,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
-502R,OTHER OFFENSE,VEHICLE TITLE / REGISTRATION OFFENSE,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
-502R,OTHER OFFENSE,VEHICLE TITLE/REG OFFENSE,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
 502T,OTHER OFFENSE,TAMPER WITH MOTOR VEHICLE,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
 5073,NON-CRIMINAL (SUBJECT SPECIFIED),NOTIFICATION OF CIVIL NO CONTACT ORDER,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
 5093,NON-CRIMINAL,LOST PASSPORT,0,Non-Index Offense,Other Offense,72,Public order/other offense,5
-5110,OTHER OFFENSE,GUN OFFENDER - DUTY TO REGISTER,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
-5110,OTHER OFFENSE,GUN OFFENDER: DUTY TO REGISTER,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
-5111,OTHER OFFENSE,GUN OFFENDER - ANNUAL REGISTRATION,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
-5111,OTHER OFFENSE,GUN OFFENDER: ANNUAL REGISTRATION,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
-5112,OTHER OFFENSE,GUN OFFENDER - DUTY TO REPORT CHANGE OF INFORMATION,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
-5112,OTHER OFFENSE,GUN OFFENDER: DUTY TO REPORT CHANGE OF INFORMATION,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
 5114,NON-CRIMINAL,FOID - REVOCATION,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
-5120,OTHER OFFENSE,ARSONIST - DUTY TO REGISTER,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
-5120,OTHER OFFENSE,ARSONIST: DUTY TO REGISTER,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
-5121,OTHER OFFENSE,ARSONIST - ANNUAL REGISTRATION,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
-5121,OTHER OFFENSE,ARSONIST: ANNUAL REGISTRATION,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
-5122,OTHER OFFENSE,ARSONIST - FAIL TO REGISTER NEW ADDRESS,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
-5122,OTHER OFFENSE,ARSONIST: FAIL TO REGISTER NEW ADDRESS,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
-5130,OTHER OFFENSE,VIOLENT OFFENDER - DUTY TO REGISTER,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
-5130,OTHER OFFENSE,VIOLENT OFFENDER: DUTY TO REGISTER,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
-5131,OTHER OFFENSE,VIOLENT OFFENDER - ANNUAL REGISTRATION,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
-5131,OTHER OFFENSE,VIOLENT OFFENDER: ANNUAL REGISTRATION,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
-5132,OTHER OFFENSE,VIOLENT OFFENDER - FAIL TO REGISTER NEW ADDRESS,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
-5132,OTHER OFFENSE,VIOLENT OFFENDER: FAIL TO REGISTER NEW ADDRESS,0,Non-Index Offense,Failure to Register as Gun/Arson/Violent Offender,67,Public order/other offense,5
