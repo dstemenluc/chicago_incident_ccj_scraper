@@ -289,7 +289,7 @@ drop_cols = [
     'id', 'case_number', 'date', 'block', 'primary_type', 'description', 'location_description', 'fbi_code',
     'x_coordinate', 'y_coordinate', 'updated_on', 'latitude', 'longitude', 'location', 'MONTH', 'DAY', 'arrest', 'iucr', 'domestic', 'year'
 ]
-df.drop(columns=drop_cols, inplace=True)
+df = df.drop(columns=drop_cols)
 
 # -----------------------------------
 # RENAME COLUMNS
@@ -459,32 +459,6 @@ print("Detailed monthly offense CSV created.")
 
 
 # ============================================================
-# AGGREGATE GUN-RELATED INCIDENTS
-# ============================================================
-
-gun_monthly_df = (
-    agg_df
-    .groupby(group_cols, as_index=False)['GunRelated']
-    .sum()
-    .rename(columns={
-        'GunRelated': 'Gun-Related Incidents'
-    })
-)
-
-monthly_features_df = monthly_features_df.merge(
-    gun_monthly_df,
-    on=group_cols,
-    how='left',
-    validate='one_to_one'
-)
-
-monthly_features_df['Gun-Related Incidents'] = (
-    monthly_features_df['Gun-Related Incidents']
-    .fillna(0)
-    .astype(int)
-)
-
-# ============================================================
 # DATASET 2: MONTHLY OFFENSE COLUMNS BY COMMUNITY AREA
 # ============================================================
 
@@ -514,10 +488,37 @@ monthly_features_df['Reported Incidents'] = (
     monthly_features_df[offense_categories].sum(axis=1)
 )
 
+# ============================================================
+# AGGREGATE GUN-RELATED INCIDENTS
+# ============================================================
+
+gun_monthly_df = (
+    agg_df
+    .groupby(group_cols, as_index=False)['GunRelated']
+    .sum()
+    .rename(columns={
+        'GunRelated': 'Gun-Related Incidents'
+    })
+)
+
+# Merge gun-related incident counts
+monthly_features_df = monthly_features_df.merge(
+    gun_monthly_df,
+    on=group_cols,
+    how='left',
+    validate='one_to_one'
+)
+
+monthly_features_df['Gun-Related Incidents'] = (
+    monthly_features_df['Gun-Related Incidents']
+    .fillna(0)
+    .astype(int)
+)
+
 # Arrange columns
 monthly_features_df = monthly_features_df[
     group_cols +
-    ['Reported Incidents'] +
+    ['Reported Incidents', 'Gun-Related Incidents'] +
     offense_categories
 ]
 
@@ -615,6 +616,44 @@ for offense in offense_categories:
         citywide_monthly_df[offense].sum()
         == original_count
     ), f"Citywide aggregation error: {offense}"
+
+# ============================================================
+# VALIDATE GUN-RELATED INCIDENT COUNTS
+# ============================================================
+
+total_gun_incidents = int(agg_df['GunRelated'].sum())
+
+# Validate community area counts
+assert (
+    monthly_features_df['Gun-Related Incidents'].sum()
+    == total_gun_incidents
+), "Community area gun-related aggregation error"
+
+# Validate citywide counts
+assert (
+    citywide_monthly_df['Gun-Related Incidents'].sum()
+    == total_gun_incidents
+), "Citywide gun-related aggregation error"
+
+# Ensure gun-related incidents do not exceed total incidents
+assert (
+    monthly_features_df['Gun-Related Incidents']
+    <= monthly_features_df['Reported Incidents']
+).all()
+
+assert (
+    citywide_monthly_df['Gun-Related Incidents']
+    <= citywide_monthly_df['Reported Incidents']
+).all()
+
+print(f"Total gun-related incidents: {total_gun_incidents:,}")
+
+print(
+    f"Percent gun-related: "
+    f"{100 * total_gun_incidents / total_incidents:.2f}%"
+)
+
+print("Gun-related incident validation checks passed.")
 
 
 # ============================================================
