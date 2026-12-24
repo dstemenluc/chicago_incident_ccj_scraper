@@ -139,31 +139,35 @@ def generate_description(row):
         label = f'reported incidents of {offense.lower()}'
 
     # Generate change statement
+        # Generate color-coded change statement
     if current == prior:
 
         change_text = (
-            f"unchanged from the same period in {prior_year}"
+            f'<b style="color:#6B7280;">unchanged</b> '
+            f'from the same period in {prior_year}'
         )
 
     elif prior == 0:
 
         change_text = (
-            f"compared to no reported incidents "
-            f"during the same period in {prior_year}"
+            f'compared to no reported incidents '
+            f'during the same period in {prior_year}'
         )
 
     elif change > 0:
 
         change_text = (
-            f"a <b>{abs(change):.1f}% increase</b> "
-            f"compared to the same period in {prior_year}"
+            f'a <b style="color:#B91C1C;">'
+            f'{abs(change):.1f}% increase</b> '
+            f'compared to the same period in {prior_year}'
         )
 
     else:
 
         change_text = (
-            f"a <b>{abs(change):.1f}% decrease</b> "
-            f"compared to the same period in {prior_year}"
+            f'a <b style="color:#15803D;">'
+            f'{abs(change):.1f}% decrease</b> '
+            f'compared to the same period in {prior_year}'
         )
 
     description = (
