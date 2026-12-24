@@ -116,6 +116,14 @@ df.head()
 
 df['date'] = pd.to_datetime(df['date'], errors='coerce')
 
+# Ensure that only incidents from 2018 forward are included
+df = df.loc[df['date'] >= pd.Timestamp('2018-01-01')].copy()
+
+# Verify the date range
+print("Earliest incident:", df['date'].min())
+print("Latest incident:", df['date'].max())
+print("Total incidents:", len(df))
+
 df['MONTH'] = df['date'].dt.month
 df['DAY'] = df['date'].dt.day
 df['YEAR'] = df['date'].dt.year
@@ -132,7 +140,13 @@ df.columns
 lookup_path = "data/cpd_offense_lookup.csv"
 lookup = pd.read_csv(lookup_path, )
 
-df = df.merge(lookup, left_on=['iucr'], right_on=['IUCR'], how='left')
+df = df.merge(
+    lookup,
+    left_on='iucr',
+    right_on='IUCR',
+    how='left',
+    validate='many_to_one'
+)
 
 print(lookup.dtypes)
 
@@ -295,3 +309,288 @@ azure_upload_df(
     filename="incident.csv",
     filepath=""
 )
+
+# ============================================================
+# CREATE MONTHLY AGGREGATED CRIME DATA
+# ============================================================
+
+# Select variables needed for aggregation
+agg_df = df[
+    [
+        'inc_data_read',
+        'CommunityArea',
+        'OffenseDescription',
+        'CaseSort'
+    ]
+].copy()
+
+# Convert incident date to datetime
+agg_df['inc_data_read'] = pd.to_datetime(
+    agg_df['inc_data_read'],
+    errors='coerce'
+)
+
+# Determine cutoff with seven-day reporting buffer
+current_month_start = (
+    (
+        pd.Timestamp.now(tz='America/Chicago')
+        .tz_localize(None)
+        .normalize()
+        - pd.Timedelta(days=7)
+    )
+    .replace(day=1)
+)
+
+# Restrict to January 2018 forward and completed months
+agg_df = agg_df.loc[
+    (agg_df['inc_data_read'] >= pd.Timestamp('2018-01-01')) &
+    (agg_df['inc_data_read'] < current_month_start)
+].copy()
+
+# Stop if no eligible records are available
+if agg_df.empty:
+    raise ValueError("No eligible incidents available for aggregation.")
+
+# Create date variables
+agg_df['year'] = agg_df['inc_data_read'].dt.year
+agg_df['month'] = agg_df['inc_data_read'].dt.month
+agg_df['month_name'] = agg_df['inc_data_read'].dt.month_name()
+
+agg_df['month_date'] = (
+    agg_df['inc_data_read']
+    .dt.to_period('M')
+    .dt.to_timestamp()
+)
+
+# Recode missing community areas to 0
+agg_df['CommunityArea'] = (
+    pd.to_numeric(
+        agg_df['CommunityArea'],
+        errors='coerce'
+    )
+    .fillna(0)
+    .astype(int)
+)
+
+# Clean offense descriptions
+agg_df['OffenseDescription'] = (
+    agg_df['OffenseDescription']
+    .fillna('Unknown')
+    .astype(str)
+    .str.strip()
+    .replace('', 'Unknown')
+)
+
+# Create output directory
+os.makedirs('data', exist_ok=True)
+
+# Identify all offense categories from the lookup table
+# This keeps columns consistent even if an offense has no incidents
+offense_categories = sorted(
+    set(
+        lookup['OffenseDescription']
+        .dropna()
+        .astype(str)
+        .str.strip()
+        .replace('', 'Unknown')
+    )
+    | set(agg_df['OffenseDescription'])
+    | {'Unknown'}
+)
+
+# Define grouping variables
+group_cols = [
+    'year',
+    'month',
+    'month_name',
+    'month_date',
+    'CommunityArea'
+]
+
+
+# ============================================================
+# DATASET 1: MONTHLY COUNTS BY OFFENSE AND COMMUNITY AREA
+# ============================================================
+
+monthly_df = (
+    agg_df.groupby(
+        group_cols + ['OffenseDescription'],
+        dropna=False
+    )
+    .size()
+    .reset_index(name='Reported Incidents')
+)
+
+# Sort data
+monthly_df = monthly_df.sort_values(
+    [
+        'year',
+        'month',
+        'CommunityArea',
+        'OffenseDescription'
+    ]
+).reset_index(drop=True)
+
+# Export long-format dataset
+monthly_df.to_csv(
+    'data/incident_monthly.csv',
+    index=False,
+    encoding='utf-8',
+    date_format='%Y-%m-%d'
+)
+
+print("Detailed monthly offense CSV created.")
+
+
+# ============================================================
+# DATASET 2: MONTHLY OFFENSE COLUMNS BY COMMUNITY AREA
+# ============================================================
+
+# Pivot offense descriptions into separate columns
+monthly_features_df = (
+    monthly_df.pivot_table(
+        index=group_cols,
+        columns='OffenseDescription',
+        values='Reported Incidents',
+        aggfunc='sum',
+        fill_value=0
+    )
+    .reindex(columns=offense_categories, fill_value=0)
+    .reset_index()
+)
+
+# Remove pivot table column index name
+monthly_features_df.columns.name = None
+
+# Ensure offense counts are integers
+monthly_features_df[offense_categories] = (
+    monthly_features_df[offense_categories].astype(int)
+)
+
+# Calculate total reported incidents
+monthly_features_df['Reported Incidents'] = (
+    monthly_features_df[offense_categories].sum(axis=1)
+)
+
+# Arrange columns
+monthly_features_df = monthly_features_df[
+    group_cols +
+    ['Reported Incidents'] +
+    offense_categories
+]
+
+# Sort data
+monthly_features_df = monthly_features_df.sort_values(
+    ['year', 'month', 'CommunityArea']
+).reset_index(drop=True)
+
+# Export wide-format community area dataset
+monthly_features_df.to_csv(
+    'data/incident_monthly_features.csv',
+    index=False,
+    encoding='utf-8',
+    date_format='%Y-%m-%d'
+)
+
+print("Monthly community area offense CSV created.")
+
+
+# ============================================================
+# DATASET 3: CITYWIDE MONTHLY OFFENSE COUNTS
+# ============================================================
+
+# Define citywide grouping variables
+citywide_group_cols = [
+    'year',
+    'month',
+    'month_name',
+    'month_date'
+]
+
+# Define count variables
+count_cols = ['Reported Incidents'] + offense_categories
+
+# Aggregate across all community areas
+citywide_monthly_df = (
+    monthly_features_df.groupby(
+        citywide_group_cols,
+        as_index=False
+    )[count_cols]
+    .sum()
+)
+
+# Sort data
+citywide_monthly_df = citywide_monthly_df.sort_values(
+    ['year', 'month']
+).reset_index(drop=True)
+
+# Export citywide monthly dataset
+citywide_monthly_df.to_csv(
+    'data/incident_monthly_citywide.csv',
+    index=False,
+    encoding='utf-8',
+    date_format='%Y-%m-%d'
+)
+
+print("Citywide monthly offense CSV created.")
+
+
+# ============================================================
+# VALIDATE ALL THREE DATASETS
+# ============================================================
+
+total_incidents = len(agg_df)
+
+# Check that total incident counts match
+assert monthly_df['Reported Incidents'].sum() == total_incidents
+
+assert (
+    monthly_features_df['Reported Incidents'].sum()
+    == total_incidents
+)
+
+assert (
+    citywide_monthly_df['Reported Incidents'].sum()
+    == total_incidents
+)
+
+# Check that individual offense totals match
+for offense in offense_categories:
+
+    original_count = (
+        agg_df['OffenseDescription'] == offense
+    ).sum()
+
+    assert (
+        monthly_features_df[offense].sum()
+        == original_count
+    ), f"Community area aggregation error: {offense}"
+
+    assert (
+        citywide_monthly_df[offense].sum()
+        == original_count
+    ), f"Citywide aggregation error: {offense}"
+
+
+# ============================================================
+# PRINT AGGREGATION SUMMARY
+# ============================================================
+
+print("======================================")
+print("MONTHLY AGGREGATION SUMMARY")
+print("======================================")
+
+print("First month:", agg_df['month_date'].min())
+print("Last month:", agg_df['month_date'].max())
+
+print(f"Total incidents: {total_incidents:,}")
+print(f"Number of offense categories: {len(offense_categories)}")
+
+print(f"Detailed monthly rows: {len(monthly_df):,}")
+print(f"Community area monthly rows: {len(monthly_features_df):,}")
+print(f"Citywide monthly rows: {len(citywide_monthly_df):,}")
+
+print("Offense categories:")
+print(offense_categories)
+
+print("All aggregation checks passed.")
