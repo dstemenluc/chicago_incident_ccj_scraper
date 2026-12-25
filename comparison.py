@@ -135,6 +135,10 @@ def generate_description(row):
     # Generate offense label
     if offense == 'Reported Incidents':
         label = 'reported incidents'
+
+    elif offense == 'Gun-Related Incidents':
+        label = 'gun-related incidents'
+    
     else:
         label = f'reported incidents of {offense.lower()}'
 
