@@ -30,6 +30,48 @@ prior_year = current_year - 1
 
 month_name = calendar.month_name[current_month]
 
+# ============================================================
+# DEFINE MONTHLY COMPARISON PERIODS
+# ============================================================
+
+# Most recent completed month
+latest_month_date = latest_date.to_period('M').to_timestamp()
+
+# Previous month
+previous_month_date = (
+    latest_month_date - pd.DateOffset(months=1)
+)
+
+# Same month in previous year
+prior_year_month_date = (
+    latest_month_date - pd.DateOffset(years=1)
+)
+
+# Select records for each comparison period
+latest_month_df = df.loc[
+    df['month_date'] == latest_month_date
+]
+
+previous_month_df = df.loc[
+    df['month_date'] == previous_month_date
+]
+
+prior_year_month_df = df.loc[
+    df['month_date'] == prior_year_month_date
+]
+
+# Validate monthly comparison periods
+for period_name, period_df in [
+    ('Latest month', latest_month_df),
+    ('Previous month', previous_month_df),
+    ('Same month prior year', prior_year_month_df)
+]:
+    if len(period_df) != 1:
+        raise ValueError(
+            f"Expected one record for {period_name}"
+        )
+
+
 print("Latest available month:", latest_date)
 print("Current comparison year:", current_year)
 print("Prior comparison year:", prior_year)
@@ -83,110 +125,239 @@ offense_columns = [
 
 results = []
 
+# ============================================================
+# CALCULATE MONTHLY AND YTD COMPARISONS
+# ============================================================
+
+def calculate_percent_change(current, previous):
+
+    if previous == 0:
+        return None
+
+    return ((current - previous) / previous) * 100
+
+
+results = []
+
 for offense in offense_columns:
+
+    # --------------------------------------------------------
+    # MONTHLY COUNTS
+    # --------------------------------------------------------
+
+    latest_month_count = int(
+        latest_month_df[offense].sum()
+    )
+
+    previous_month_count = int(
+        previous_month_df[offense].sum()
+    )
+
+    prior_year_month_count = int(
+        prior_year_month_df[offense].sum()
+    )
+
+    # Month-over-month change
+    mom_numeric_change = (
+        latest_month_count - previous_month_count
+    )
+
+    mom_percent_change = calculate_percent_change(
+        latest_month_count,
+        previous_month_count
+    )
+
+    # Same-month annual change
+    yoy_numeric_change = (
+        latest_month_count - prior_year_month_count
+    )
+
+    yoy_percent_change = calculate_percent_change(
+        latest_month_count,
+        prior_year_month_count
+    )
+
+    # --------------------------------------------------------
+    # YEAR-TO-DATE COUNTS
+    # --------------------------------------------------------
 
     current_count = int(current_ytd[offense].sum())
     prior_count = int(prior_ytd[offense].sum())
 
     numeric_change = current_count - prior_count
 
-    if prior_count > 0:
-        percent_change = (
-            numeric_change / prior_count
-        ) * 100
-    else:
-        percent_change = None
+    percent_change = calculate_percent_change(
+        current_count,
+        prior_count
+    )
+
+    # --------------------------------------------------------
+    # STORE RESULTS
+    # --------------------------------------------------------
 
     results.append({
+
         'OffenseDescription': offense,
+
         'CurrentYear': current_year,
         'PriorYear': prior_year,
         'ThroughMonth': current_month,
         'ThroughMonthName': month_name,
+
+        # Monthly comparisons
+        'LatestMonthCount': latest_month_count,
+        'PreviousMonthCount': previous_month_count,
+        'PriorYearMonthCount': prior_year_month_count,
+
+        'MoMNumericChange': mom_numeric_change,
+        'MoMPercentChange': mom_percent_change,
+
+        'YoYNumericChange': yoy_numeric_change,
+        'YoYPercentChange': yoy_percent_change,
+
+        # YTD comparisons
         'CurrentYTD': current_count,
         'PriorYTD': prior_count,
         'NumericChange': numeric_change,
         'PercentChange': percent_change
+
     })
 
 comparison_df = pd.DataFrame(results)
 
 # ============================================================
+# FORMAT COLOR-CODED PERCENTAGE CHANGES
+# ============================================================
+
+def format_change(current, previous):
+
+    # No change
+    if current == previous:
+
+        return (
+            '<b style="color:#6B7280; '
+            'background-color:#F3F4F6; '
+            'padding:2px 5px; border-radius:3px;">'
+            'no change</b>'
+        )
+
+    # Previous count was zero
+    if previous == 0:
+
+        return (
+            '<b>an increase</b>'
+        )
+
+    change = ((current - previous) / previous) * 100
+
+    # Increase
+    if change > 0:
+
+        return (
+            f'a <b style="color:#B91C1C; '
+            f'background-color:#FEE2E2; '
+            f'padding:2px 5px; border-radius:3px;">'
+            f'{abs(change):.1f}% increase</b>'
+        )
+
+    # Decrease
+    else:
+
+        return (
+            f'a <b style="color:#15803D; '
+            f'background-color:#DCFCE7; '
+            f'padding:2px 5px; border-radius:3px;">'
+            f'{abs(change):.1f}% decrease</b>'
+        )
+
+# ============================================================
 # GENERATE CHART DESCRIPTIONS
+# ============================================================
+
+# ============================================================
+# GENERATE DATAWRAPPER CHART DESCRIPTIONS
 # ============================================================
 
 def generate_description(row):
 
     offense = row['OffenseDescription']
-    current = row['CurrentYTD']
-    prior = row['PriorYTD']
-    change = row['PercentChange']
 
-    # Generate reporting period
-    if current_month == 1:
-        period = f"January {current_year}"
-    elif current_month == 12:
-        period = f"January through December {current_year}"
-    else:
-        period = (
-            f"January through {month_name} {current_year}"
-        )
+    # --------------------------------------------------------
+    # GENERATE OFFENSE LABEL
+    # --------------------------------------------------------
 
-    # Generate offense label
     if offense == 'Reported Incidents':
+
         label = 'reported incidents'
 
     elif offense == 'Gun-Related Incidents':
+
         label = 'gun-related incidents'
-    
+
     else:
+
         label = f'reported incidents of {offense.lower()}'
 
-    # Generate change statement
-        # Generate color-coded change statement
-    if current == prior:
+    # --------------------------------------------------------
+    # MONTHLY COMPARISON
+    # --------------------------------------------------------
 
-        change_text = (
-            f'<b style="color:#6B7280;">unchanged</b> '
-            f'from the same period in {prior_year}'
-        )
+    latest_count = row['LatestMonthCount']
+    previous_count = row['PreviousMonthCount']
+    prior_year_month_count = row['PriorYearMonthCount']
 
-    elif prior == 0:
+    mom_change = format_change(
+        latest_count,
+        previous_count
+    )
 
-        change_text = (
-            f'compared to no reported incidents '
-            f'during the same period in {prior_year}'
-        )
+    yoy_change = format_change(
+        latest_count,
+        prior_year_month_count
+    )
 
-    elif change > 0:
+    monthly_description = (
+        f'In {month_name} {current_year}, Chicago recorded '
+        f'<b>{latest_count:,}</b> {label}, '
+        f'{mom_change} from the previous month and '
+        f'{yoy_change} from {month_name} {prior_year}.'
+    )
 
-        change_text = (
-            f'a <b style="color:#B91C1C;">'
-            f'{abs(change):.1f}% increase</b> '
-            f'compared to the same period in {prior_year}'
-        )
+    # --------------------------------------------------------
+    # YEAR-TO-DATE COMPARISON
+    # --------------------------------------------------------
+
+    current = row['CurrentYTD']
+    prior = row['PriorYTD']
+
+    ytd_change = format_change(current, prior)
+
+    if current_month == 1:
+
+        period = f'January {current_year}'
 
     else:
 
-        change_text = (
-            f'a <b style="color:#15803D;">'
-            f'{abs(change):.1f}% decrease</b> '
-            f'compared to the same period in {prior_year}'
+        period = (
+            f'January through {month_name} {current_year}'
         )
 
-    description = (
-        f"From {period}, Chicago recorded "
-        f"<b>{current:,}</b> {label}, "
-        f"{change_text}."
+    ytd_description = (
+        f'From {period}, Chicago recorded '
+        f'<b>{current:,}</b> {label}, '
+        f'{ytd_change} compared to the same period '
+        f'in {prior_year}.'
     )
 
-    return description
+    # --------------------------------------------------------
+    # COMBINE MONTHLY AND YTD DESCRIPTIONS
+    # --------------------------------------------------------
 
-
-comparison_df['Description'] = comparison_df.apply(
-    generate_description,
-    axis=1
-)
+    return (
+        monthly_description +
+        '<br><br>' +
+        ytd_description
+    )
 
 # ============================================================
 # EXPORT COMPARISON DATA
@@ -201,13 +372,15 @@ comparison_df.to_csv(
 print("YTD comparison CSV created.")
 
 print(
-    comparison_df[
-        [
-            'OffenseDescription',
-            'CurrentYTD',
-            'PriorYTD',
-            'NumericChange',
-            'PercentChange'
-        ]
-    ].to_string(index=False)
+    comparison_df[[
+        'OffenseDescription',
+        'LatestMonthCount',
+        'PreviousMonthCount',
+        'MoMPercentChange',
+        'PriorYearMonthCount',
+        'YoYPercentChange',
+        'CurrentYTD',
+        'PriorYTD',
+        'PercentChange'
+    ]].to_string(index=False)
 )

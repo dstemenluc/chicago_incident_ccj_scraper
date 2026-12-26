@@ -11,13 +11,13 @@ DATA_FILE = 'data/incident_ytd_comparison.csv'
 # Map offense descriptions to existing Datawrapper chart IDs
 CHART_MAP = {
     'Reported Incidents': 'ExdV1',
+    'Gun-Related Incidents': 'MK8rA',
     'Murder - 1st Degree': 'Kv3V5',
     'Armed Robbery': 'kU1dw',
     'Burglary': '9AUFG',
-    'Gun-Related Incidents': 'MK8rA'
-    #'Motor Vehicle Theft': 'XXXXX',
-    #'Robbery': 'XXXXX',
-    #'Theft': 'XXXXX'
+    'Motor Vehicle Theft': 'Kki40',
+    'Retail Theft': 'yaF7N',
+    'Aggravated Assault': 'aUqhT'
 }
 
 # ============================================================
