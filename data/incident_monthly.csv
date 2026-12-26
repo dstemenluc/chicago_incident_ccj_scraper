@@ -166848,7 +166848,7 @@ year,month,month_name,month_date,CommunityArea,OffenseDescription,Reported Incid
 2024,4,April,2024-04-01,65,Sex Offense - Other,3
 2024,4,April,2024-04-01,65,Stalking,1
 2024,4,April,2024-04-01,65,Theft,14
-2024,4,April,2024-04-01,65,Unknown,2
+2024,4,April,2024-04-01,65,Unknown,3
 2024,4,April,2024-04-01,65,Unlawful Use of a Weapon,1
 2024,4,April,2024-04-01,65,Violation of Order of Protection,3
 2024,4,April,2024-04-01,66,Aggravated Assault,22
@@ -201225,7 +201225,7 @@ year,month,month_name,month_date,CommunityArea,OffenseDescription,Reported Incid
 2025,8,August,2025-08-01,25,Endangering the Life of a Child,1
 2025,8,August,2025-08-01,25,Failure to Register as Gun/Arson/Violent Offender,4
 2025,8,August,2025-08-01,25,Failure to Register as a Sex Offender,1
-2025,8,August,2025-08-01,25,Fraud,40
+2025,8,August,2025-08-01,25,Fraud,41
 2025,8,August,2025-08-01,25,Gun Offense - Other,4
 2025,8,August,2025-08-01,25,Harassment,25
 2025,8,August,2025-08-01,25,Human Traffkicking,1
@@ -207985,7 +207985,7 @@ year,month,month_name,month_date,CommunityArea,OffenseDescription,Reported Incid
 2025,11,November,2025-11-01,28,Domestic Battery,37
 2025,11,November,2025-11-01,28,Drug Offense - Other,1
 2025,11,November,2025-11-01,28,Failure to Register as Gun/Arson/Violent Offender,2
-2025,11,November,2025-11-01,28,Fraud,48
+2025,11,November,2025-11-01,28,Fraud,49
 2025,11,November,2025-11-01,28,Gun Offense - Other,1
 2025,11,November,2025-11-01,28,Harassment,33
 2025,11,November,2025-11-01,28,Kidnapping,1
@@ -209132,7 +209132,7 @@ year,month,month_name,month_date,CommunityArea,OffenseDescription,Reported Incid
 2025,11,November,2025-11-01,69,Arson,3
 2025,11,November,2025-11-01,69,Assault,43
 2025,11,November,2025-11-01,69,Battery,34
-2025,11,November,2025-11-01,69,Burglary,13
+2025,11,November,2025-11-01,69,Burglary,12
 2025,11,November,2025-11-01,69,Child Abuse/Abandonment,1
 2025,11,November,2025-11-01,69,Conceal Carry Violation,1
 2025,11,November,2025-11-01,69,Criminal Damage to Government Property,1
@@ -229079,7 +229079,7 @@ year,month,month_name,month_date,CommunityArea,OffenseDescription,Reported Incid
 2026,9,September,2026-09-01,6,Drug Offense - Other,1
 2026,9,September,2026-09-01,6,Failure to Register as Gun/Arson/Violent Offender,1
 2026,9,September,2026-09-01,6,Failure to Register as a Sex Offender,1
-2026,9,September,2026-09-01,6,Fraud,41
+2026,9,September,2026-09-01,6,Fraud,42
 2026,9,September,2026-09-01,6,Harassment,7
 2026,9,September,2026-09-01,6,Manufacture/Delivery of Controlled Substance,1
 2026,9,September,2026-09-01,6,Motor Vehicle Theft,30
@@ -231837,7 +231837,7 @@ year,month,month_name,month_date,CommunityArea,OffenseDescription,Reported Incid
 2026,10,October,2026-10-01,25,Endangering the Life of a Child,2
 2026,10,October,2026-10-01,25,Failure to Register as Gun/Arson/Violent Offender,3
 2026,10,October,2026-10-01,25,Failure to Register as a Sex Offender,6
-2026,10,October,2026-10-01,25,Fraud,31
+2026,10,October,2026-10-01,25,Fraud,32
 2026,10,October,2026-10-01,25,Harassment,34
 2026,10,October,2026-10-01,25,Home Invasion,2
 2026,10,October,2026-10-01,25,Indescent Solicitation of a Child,1
@@ -233416,6 +233416,7 @@ year,month,month_name,month_date,CommunityArea,OffenseDescription,Reported Incid
 2026,11,November,2026-11-01,0,Criminal Sexual Abuse,6
 2026,11,November,2026-11-01,0,Criminal Sexual Assault,23
 2026,11,November,2026-11-01,0,Fraud,4
+2026,11,November,2026-11-01,0,Sex Offense - Other,1
 2026,11,November,2026-11-01,0,Unknown,1
 2026,11,November,2026-11-01,1,Aggravated Assault,5
 2026,11,November,2026-11-01,1,Aggravated Battery,8
@@ -233647,7 +233648,6 @@ year,month,month_name,month_date,CommunityArea,OffenseDescription,Reported Incid
 2026,11,November,2026-11-01,9,Criminal Sexual Assault,1
 2026,11,November,2026-11-01,9,Fraud,3
 2026,11,November,2026-11-01,9,Harassment,2
-2026,11,November,2026-11-01,9,Indescent Solicitation of a Child,1
 2026,11,November,2026-11-01,9,Motor Vehicle Theft,1
 2026,11,November,2026-11-01,9,Other Offense,1
 2026,11,November,2026-11-01,9,Retail Theft,2
@@ -233874,7 +233874,7 @@ year,month,month_name,month_date,CommunityArea,OffenseDescription,Reported Incid
 2026,11,November,2026-11-01,20,Criminal Damage to Property,4
 2026,11,November,2026-11-01,20,Criminal Damage to Vehicle,8
 2026,11,November,2026-11-01,20,Domestic Battery,10
-2026,11,November,2026-11-01,20,Fraud,2
+2026,11,November,2026-11-01,20,Fraud,3
 2026,11,November,2026-11-01,20,Harassment,4
 2026,11,November,2026-11-01,20,Motor Vehicle Theft,18
 2026,11,November,2026-11-01,20,Possession of a Controlled Substance,1
@@ -234544,7 +234544,7 @@ year,month,month_name,month_date,CommunityArea,OffenseDescription,Reported Incid
 2026,11,November,2026-11-01,42,Domestic Battery,32
 2026,11,November,2026-11-01,42,Drug Offense - Other,1
 2026,11,November,2026-11-01,42,Failure to Register as Gun/Arson/Violent Offender,1
-2026,11,November,2026-11-01,42,Fraud,9
+2026,11,November,2026-11-01,42,Fraud,10
 2026,11,November,2026-11-01,42,Harassment,10
 2026,11,November,2026-11-01,42,Home Invasion,1
 2026,11,November,2026-11-01,42,Motor Vehicle Theft,28
@@ -235157,7 +235157,7 @@ year,month,month_name,month_date,CommunityArea,OffenseDescription,Reported Incid
 2026,11,November,2026-11-01,66,Aggravated Domestic Battery,3
 2026,11,November,2026-11-01,66,Armed Robbery,2
 2026,11,November,2026-11-01,66,Arson,1
-2026,11,November,2026-11-01,66,Assault,24
+2026,11,November,2026-11-01,66,Assault,25
 2026,11,November,2026-11-01,66,Battery,15
 2026,11,November,2026-11-01,66,Burglary,9
 2026,11,November,2026-11-01,66,Criminal Damage to Property,25
