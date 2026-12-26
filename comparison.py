@@ -210,10 +210,10 @@ for offense in offense_columns:
         'YoYPercentChange': yoy_percent_change,
 
         # YTD comparisons
-        'CurrentYTD': current_count,
-        'PriorYTD': prior_count,
-        'NumericChange': numeric_change,
-        'PercentChange': percent_change
+        'Prior YTD': prior_count,
+        'Current YTD': current_count,
+        'Numeric Change': numeric_change,
+        'Percent Change': percent_change
 
     })
 
@@ -264,37 +264,34 @@ def format_change(current, previous):
             f'{abs(change):.1f}% decrease</b>'
         )
 
-# ============================================================
-# GENERATE CHART DESCRIPTIONS
-# ============================================================
 
 # ============================================================
-# GENERATE DATAWRAPPER CHART DESCRIPTIONS
+# GENERATE OFFENSE LABEL
 # ============================================================
 
-def generate_description(row):
-
-    offense = row['OffenseDescription']
-
-    # --------------------------------------------------------
-    # GENERATE OFFENSE LABEL
-    # --------------------------------------------------------
+def get_offense_label(offense):
 
     if offense == 'Reported Incidents':
 
-        label = 'reported incidents'
+        return 'reported incidents'
 
     elif offense == 'Gun-Related Incidents':
 
-        label = 'gun-related incidents'
+        return 'gun-related incidents'
 
     else:
 
-        label = f'reported incidents of {offense.lower()}'
+        return f'reported incidents of {offense.lower()}'
 
-    # --------------------------------------------------------
-    # MONTHLY COMPARISON
-    # --------------------------------------------------------
+   # ============================================================
+# GENERATE MONTHLY CHART DESCRIPTION
+# ============================================================
+
+def generate_monthly_description(row):
+
+    label = get_offense_label(
+        row['OffenseDescription']
+    )
 
     latest_count = row['LatestMonthCount']
     previous_count = row['PreviousMonthCount']
@@ -310,19 +307,24 @@ def generate_description(row):
         prior_year_month_count
     )
 
-    monthly_description = (
+    return (
         f'In {month_name} {current_year}, Chicago recorded '
         f'<b>{latest_count:,}</b> {label}, '
         f'{mom_change} from the previous month and '
         f'{yoy_change} from {month_name} {prior_year}.'
     )
+    # ============================================================
+# GENERATE YTD CHART DESCRIPTION
+# ============================================================
 
-    # --------------------------------------------------------
-    # YEAR-TO-DATE COMPARISON
-    # --------------------------------------------------------
+def generate_ytd_description(row):
 
-    current = row['CurrentYTD']
-    prior = row['PriorYTD']
+    label = get_offense_label(
+        row['OffenseDescription']
+    )
+
+    current = row['Current YTD']
+    prior = row['Prior YTD']
 
     ytd_change = format_change(current, prior)
 
@@ -336,45 +338,61 @@ def generate_description(row):
             f'January through {month_name} {current_year}'
         )
 
-    ytd_description = (
+    return (
         f'From {period}, Chicago recorded '
         f'<b>{current:,}</b> {label}, '
         f'{ytd_change} compared to the same period '
         f'in {prior_year}.'
     )
 
-    # --------------------------------------------------------
-    # COMBINE MONTHLY AND YTD DESCRIPTIONS
-    # --------------------------------------------------------
-
-    return (
-        monthly_description +
-        '<br><br>' +
-        ytd_description
-    )
-
-
 # ============================================================
 # APPLY DESCRIPTION FUNCTION
 # ============================================================
 
-comparison_df['Description'] = comparison_df.apply(
-    generate_description,
+# ============================================================
+# APPLY DESCRIPTION FUNCTIONS
+# ============================================================
+
+comparison_df['MonthlyDescription'] = comparison_df.apply(
+    generate_monthly_description,
     axis=1
 )
 
-# Validate generated descriptions
-assert 'Description' in comparison_df.columns, (
-    "Description column is missing"
+comparison_df['YTDDescription'] = comparison_df.apply(
+    generate_ytd_description,
+    axis=1
 )
 
-assert comparison_df['Description'].notna().all(), (
-    "One or more descriptions are missing"
+# Retain combined description for existing charts
+comparison_df['Description'] = (
+    comparison_df['MonthlyDescription']
+    + '<br><br>'
+    + comparison_df['YTDDescription']
 )
 
-assert comparison_df['Description'].str.strip().ne('').all(), (
-    "One or more descriptions are empty"
-)
+# ============================================================
+# VALIDATE GENERATED DESCRIPTIONS
+# ============================================================
+
+description_columns = [
+    'MonthlyDescription',
+    'YTDDescription',
+    'Description'
+]
+
+for col in description_columns:
+
+    assert col in comparison_df.columns, (
+        f"{col} column is missing"
+    )
+
+    assert comparison_df[col].notna().all(), (
+        f"Missing values in {col}"
+    )
+
+    assert comparison_df[col].str.strip().ne('').all(), (
+        f"Empty values in {col}"
+    )
 
 print("All description validation checks passed.")
 
@@ -397,8 +415,8 @@ print(
         'MoMPercentChange',
         'PriorYearMonthCount',
         'YoYPercentChange',
-        'CurrentYTD',
-        'PriorYTD',
-        'PercentChange'
+        'Current YTD',
+        'Prior YTD',
+        'Percent Change'
     ]].to_string(index=False)
 )

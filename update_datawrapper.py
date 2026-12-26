@@ -9,7 +9,7 @@ import requests
 DATA_FILE = 'data/incident_ytd_comparison.csv'
 
 # Map offense descriptions to existing Datawrapper chart IDs
-CHART_MAP = {
+MONTHLY_CHART_MAP = {
     'Reported Incidents': 'ExdV1',
     'Gun-Related Incidents': 'MK8rA',
     'Murder - 1st Degree': 'Kv3V5',
@@ -19,6 +19,16 @@ CHART_MAP = {
     'Retail Theft': 'yaF7N',
     'Aggravated Assault': 'aUqhT'
 }
+
+#YTD_CHART_MAP = {
+#    'Reported Incidents': 'XXXXX',
+#    'Murder - 1st Degree': 'XXXXX',
+#    'Armed Robbery': 'XXXXX',
+#    'Burglary': 'XXXXX',
+#    'Gun-Related Incidents': 'XXXXX',
+#    'Motor Vehicle Theft': 'XXXXX',
+#    'Theft': 'XXXXX'
+#}
 
 # ============================================================
 # IMPORT YTD COMPARISON DATA
@@ -49,66 +59,110 @@ headers = {
 # UPDATE AND REPUBLISH EXISTING CHARTS
 # ============================================================
 
-updated_charts = 0
+# ============================================================
+# UPDATE DATAWRAPPER CHARTS
+# ============================================================
 
-for offense, chart_id in CHART_MAP.items():
+def update_charts(chart_map, description_column):
 
-    # Skip charts without a configured ID
-    if not chart_id or chart_id == 'XXXXX':
-        print(f"Skipping {offense}: No chart ID configured.")
-        continue
+    updated_charts = 0
 
-    matching_row = comparison_df.loc[
-        comparison_df['OffenseDescription'] == offense
-    ]
+    # Verify description column exists
+    if description_column not in comparison_df.columns:
 
-    if len(matching_row) != 1:
         raise ValueError(
-            f"Expected exactly one comparison row for {offense}"
+            f"Missing description column: {description_column}"
         )
 
-    description = matching_row.iloc[0]['Description']
+    for offense, chart_id in chart_map.items():
 
-    print("--------------------------------------")
-    print("Offense:", offense)
-    print("Chart ID:", chart_id)
-    print("Description:", description)
+        if not chart_id or chart_id == 'XXXXX':
 
-    # Update chart description
-    response = requests.patch(
-        f'https://api.datawrapper.de/v3/charts/{chart_id}',
-        headers=headers,
-        json={
-            'metadata': {
-                'describe': {
-                    'intro': description
+            print(f"Skipping {offense}: No chart ID configured.")
+            continue
+
+        # Find matching offense
+        matching_row = comparison_df.loc[
+            comparison_df['OffenseDescription']
+            .str.strip()
+            .str.casefold()
+            == offense.strip().casefold()
+        ]
+
+        if len(matching_row) != 1:
+
+            raise ValueError(
+                f"Expected exactly one comparison row for {offense}"
+            )
+
+        description = matching_row.iloc[0][description_column]
+
+        print("--------------------------------------")
+        print("Offense:", offense)
+        print("Chart ID:", chart_id)
+        print("Description type:", description_column)
+        print("Description:", description)
+
+        # Update chart description
+        response = requests.patch(
+            f'https://api.datawrapper.de/v3/charts/{chart_id}',
+            headers=headers,
+            json={
+                'metadata': {
+                    'describe': {
+                        'intro': description
+                    }
                 }
-            }
-        },
-        timeout=60
-    )
+            },
+            timeout=60
+        )
 
-    response.raise_for_status()
+        response.raise_for_status()
 
-    print("Chart description updated.")
+        print("Chart description updated.")
 
-    # Republish existing chart
-    response = requests.post(
-        f'https://api.datawrapper.de/v3/charts/{chart_id}/publish',
-        headers=headers,
-        timeout=120
-    )
+        # Republish chart
+        response = requests.post(
+            f'https://api.datawrapper.de/v3/charts/{chart_id}/publish',
+            headers=headers,
+            timeout=120
+        )
 
-    response.raise_for_status()
+        response.raise_for_status()
 
-    updated_charts += 1
+        updated_charts += 1
 
-    print("Chart publishing requested.")
+        print("Chart publishing requested.")
+
+    return updated_charts
 
 # ============================================================
-# SUMMARY
+# UPDATE MONTHLY LINE CHARTS
+# ============================================================
+
+print("\nUPDATING MONTHLY LINE CHARTS")
+
+monthly_updated = update_charts(
+    MONTHLY_CHART_MAP,
+    'MonthlyDescription'
+)
+
+# ============================================================
+# UPDATE YTD BAR CHARTS
+# ============================================================
+
+print("\nUPDATING YTD BAR CHARTS")
+
+ytd_updated = update_charts(
+    YTD_CHART_MAP,
+    'YTDDescription'
+)
+
+# ============================================================
+# PRINT SUMMARY
 # ============================================================
 
 print("--------------------------------------")
-print(f"Chart updates submitted: {updated_charts}")
-print("Datawrapper processing completed.")
+print(f"Monthly charts updated: {monthly_updated}")
+print(f"YTD charts updated: {ytd_updated}")
+print(f"Total charts updated: {monthly_updated + ytd_updated}")
