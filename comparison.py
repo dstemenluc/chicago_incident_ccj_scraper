@@ -120,12 +120,6 @@ offense_columns = [
 ]
 
 # ============================================================
-# CALCULATE YTD COMPARISONS
-# ============================================================
-
-results = []
-
-# ============================================================
 # CALCULATE MONTHLY AND YTD COMPARISONS
 # ============================================================
 
@@ -359,10 +353,34 @@ def generate_description(row):
         ytd_description
     )
 
+
 # ============================================================
-# EXPORT COMPARISON DATA
+# APPLY DESCRIPTION FUNCTION
 # ============================================================
 
+comparison_df['Description'] = comparison_df.apply(
+    generate_description,
+    axis=1
+)
+
+# Validate generated descriptions
+assert 'Description' in comparison_df.columns, (
+    "Description column is missing"
+)
+
+assert comparison_df['Description'].notna().all(), (
+    "One or more descriptions are missing"
+)
+
+assert comparison_df['Description'].str.strip().ne('').all(), (
+    "One or more descriptions are empty"
+)
+
+print("All description validation checks passed.")
+
+# ============================================================
+# EXPORT COMPARISON DATA
+# ============================================================ 
 comparison_df.to_csv(
     'data/incident_ytd_comparison.csv',
     index=False,
