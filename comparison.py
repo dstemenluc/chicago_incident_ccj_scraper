@@ -248,9 +248,9 @@ comparison_df = comparison_df.loc[
         comparison_df['OffenseDescription'].isin(protected_categories)
         |
         (
-            (comparison_df['CurrentYTD'] >= min_ytd_incidents)
+            (comparison_df['Current YTD'] >= min_ytd_incidents)
             &
-            (comparison_df['PriorYTD'] >= min_ytd_incidents)
+            (comparison_df['Prior YTD'] >= min_ytd_incidents)
         )
     )
 ].copy().reset_index(drop=True)
