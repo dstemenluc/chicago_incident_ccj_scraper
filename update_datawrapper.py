@@ -20,15 +20,16 @@ MONTHLY_CHART_MAP = {
     'Aggravated Assault': 'aUqhT'
 }
 
-#YTD_CHART_MAP = {
-#    'Reported Incidents': 'XXXXX',
+YTD_CHART_MAP = {
+    'Reported Incidents': '70XR3'
 #    'Murder - 1st Degree': 'XXXXX',
 #    'Armed Robbery': 'XXXXX',
 #    'Burglary': 'XXXXX',
 #    'Gun-Related Incidents': 'XXXXX',
 #    'Motor Vehicle Theft': 'XXXXX',
 #    'Theft': 'XXXXX'
-#}
+}
+
 
 # ============================================================
 # IMPORT YTD COMPARISON DATA
