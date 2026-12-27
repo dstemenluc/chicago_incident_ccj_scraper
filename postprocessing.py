@@ -150,9 +150,6 @@ df = df.merge(
 
 print(lookup.dtypes)
 
-# -----------------------------------
-# Gun Flag
-# -----------------------------------
 
 # ============================================================
 # IDENTIFY GUN-RELATED INCIDENTS
@@ -166,6 +163,16 @@ df['GunRelated'] = (
         na=False,
         regex=True
     )
+    .astype(int)
+)
+
+# ============================================================
+# IDENTIFY VIOLENT INCIDENTS
+# ============================================================
+
+df['ViolentOffense'] = (
+    pd.to_numeric(df['IndexOffenseSort'], errors='coerce')
+    .eq(1)
     .astype(int)
 )
 
@@ -200,8 +207,9 @@ df.loc[
     'Domestic'
 ] = 'DV Incident'
 
+
 # -----------------------------------
-# ARREST FLAGS
+# Arrest FLAGS
 # -----------------------------------
 
 df['ArrestSort'] = df['arrest'].map({
@@ -213,6 +221,7 @@ df['Arrest'] = df['arrest'].map({
     True: 'arrest',
     False: 'No arrest'
 })
+
 
 # -----------------------------------
 # POLICE DISTRICT FUNCTION
@@ -337,7 +346,7 @@ azure_upload_df(
 # Select variables needed for aggregation
 agg_df = df[
     ['inc_data_read', 'CommunityArea',
-     'OffenseDescription', 'CaseSort', 'GunRelated']
+     'OffenseDescription', 'CaseSort', 'GunRelated', 'ViolentOffense']
 ].copy()
 
 # Convert incident date to datetime
@@ -489,28 +498,38 @@ monthly_features_df['Reported Incidents'] = (
 )
 
 # ============================================================
-# AGGREGATE GUN-RELATED INCIDENTS
+# AGGREGATE GUN-RELATED AND VIOLENT INCIDENTS
 # ============================================================
 
-gun_monthly_df = (
+additional_monthly_df = (
     agg_df
-    .groupby(group_cols, as_index=False)['GunRelated']
-    .sum()
+    .groupby(group_cols, as_index=False)
+    .agg({
+        'GunRelated': 'sum',
+        'ViolentOffense': 'sum'
+    })
     .rename(columns={
-        'GunRelated': 'Gun-Related Incidents'
+        'GunRelated': 'Gun-Related Incidents',
+        'ViolentOffense': 'Violent Incidents'
     })
 )
 
-# Merge gun-related incident counts
+# Merge additional incident measures
 monthly_features_df = monthly_features_df.merge(
-    gun_monthly_df,
+    additional_monthly_df,
     on=group_cols,
     how='left',
     validate='one_to_one'
 )
 
-monthly_features_df['Gun-Related Incidents'] = (
-    monthly_features_df['Gun-Related Incidents']
+# Ensure counts are integers
+additional_count_cols = [
+    'Gun-Related Incidents',
+    'Violent Incidents'
+]
+
+monthly_features_df[additional_count_cols] = (
+    monthly_features_df[additional_count_cols]
     .fillna(0)
     .astype(int)
 )
@@ -518,7 +537,7 @@ monthly_features_df['Gun-Related Incidents'] = (
 # Arrange columns
 monthly_features_df = monthly_features_df[
     group_cols +
-    ['Reported Incidents', 'Gun-Related Incidents'] +
+    ['Reported Incidents', 'Gun-Related Incidents', 'Violent Incidents'] +
     offense_categories
 ]
 
@@ -553,7 +572,8 @@ citywide_group_cols = [
 # Define count variables
 count_cols = [
     'Reported Incidents',
-    'Gun-Related Incidents'
+    'Gun-Related Incidents',
+    'Violent Incidents'
 ] + offense_categories
 
 # Aggregate across all community areas
@@ -654,6 +674,43 @@ print(
 )
 
 print("Gun-related incident validation checks passed.")
+
+# ============================================================
+# VALIDATE VIOLENT INCIDENT COUNTS
+# ============================================================
+
+total_violent_incidents = int(
+    agg_df['ViolentOffense'].sum()
+)
+
+assert (
+    monthly_features_df['Violent Incidents'].sum()
+    == total_violent_incidents
+), "Community area violent incident aggregation error"
+
+assert (
+    citywide_monthly_df['Violent Incidents'].sum()
+    == total_violent_incidents
+), "Citywide violent incident aggregation error"
+
+assert (
+    monthly_features_df['Violent Incidents']
+    <= monthly_features_df['Reported Incidents']
+).all()
+
+assert (
+    citywide_monthly_df['Violent Incidents']
+    <= citywide_monthly_df['Reported Incidents']
+).all()
+
+print(f"Total violent incidents: {total_violent_incidents:,}")
+
+print(
+    f"Percent violent: "
+    f"{100 * total_violent_incidents / total_incidents:.2f}%"
+)
+
+print("Violent incident validation checks passed.")
 
 
 # ============================================================

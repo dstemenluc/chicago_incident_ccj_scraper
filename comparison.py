@@ -219,6 +219,50 @@ for offense in offense_columns:
 
 comparison_df = pd.DataFrame(results)
 
+
+# ============================================================
+# EXCLUDE LOW-FREQUENCY OFFENSES FROM COMPARISON TABLE
+# ============================================================
+
+MIN_INCIDENTS_PER_MONTH = 2
+
+min_ytd_incidents = MIN_INCIDENTS_PER_MONTH * current_month
+
+# Always retain overall and gun-related incident counts
+protected_categories = [
+    'Reported Incidents',
+    'Gun-Related Incidents',
+    'Violent Incidents'
+]
+
+original_category_count = len(comparison_df)
+
+# Retain offenses meeting the minimum threshold in both years
+# Retain offenses meeting the minimum threshold in both years
+# Exclude Unknown offenses from the comparison table
+
+comparison_df = comparison_df.loc[
+    (comparison_df['OffenseDescription'] != 'Unknown')
+    &
+    (
+        comparison_df['OffenseDescription'].isin(protected_categories)
+        |
+        (
+            (comparison_df['CurrentYTD'] >= min_ytd_incidents)
+            &
+            (comparison_df['PriorYTD'] >= min_ytd_incidents)
+        )
+    )
+].copy().reset_index(drop=True)
+
+print(f"Minimum YTD incident threshold: {min_ytd_incidents}")
+print(f"Original offense categories: {original_category_count}")
+print(f"Retained offense categories: {len(comparison_df)}")
+print(
+    f"Excluded offense categories: "
+    f"{original_category_count - len(comparison_df)}"
+)
+
 # ============================================================
 # FORMAT COLOR-CODED PERCENTAGE CHANGES
 # ============================================================
@@ -278,6 +322,10 @@ def get_offense_label(offense):
     elif offense == 'Gun-Related Incidents':
 
         return 'gun-related incidents'
+
+    elif offense == 'Violent Incidents':
+    
+            return 'reported violent incidents'
 
     else:
 
@@ -344,10 +392,6 @@ def generate_ytd_description(row):
         f'{ytd_change} compared to the same period '
         f'in {prior_year}.'
     )
-
-# ============================================================
-# APPLY DESCRIPTION FUNCTION
-# ============================================================
 
 # ============================================================
 # APPLY DESCRIPTION FUNCTIONS

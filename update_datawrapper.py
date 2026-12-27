@@ -12,6 +12,7 @@ DATA_FILE = 'data/incident_ytd_comparison.csv'
 MONTHLY_CHART_MAP = {
     'Reported Incidents': 'ExdV1',
     'Gun-Related Incidents': 'MK8rA',
+    'Violent Incidents': 'tJNzS',
     'Murder - 1st Degree': 'Kv3V5',
     'Armed Robbery': 'kU1dw',
     'Burglary': '9AUFG',
